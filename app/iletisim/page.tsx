@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { buildMetadata } from '@/lib/seo';
-import { ContentImage, getVisual } from '@/lib/visuals';
+import { ContentImage, getVisual, getSecondaryVisual } from '@/lib/visuals';
 
 export const metadata: Metadata = buildMetadata({
   title: 'İletişim – Bursa Betonarme Statik Proje',
@@ -22,6 +22,7 @@ export default function ContactPage() {
         <section className="contact-detail-card"><span className="contact-kicker">ÇALIŞMA ALANI</span><h3>Bursa ve çevresi</h3><p>Betonarme statik proje, mevcut yapı analizi, güçlendirme ve endüstriyel yapı mühendisliği.</p></section>
       </div>
     </div>
+    <ContentImage visual={getSecondaryVisual('iletisim','akustik')} />
     <section className="contact-documents"><h2>İlk değerlendirme için paylaşılabilecek belgeler</h2><div className="document-grid"><div><strong>Yeni yapı</strong><p>Güncel mimari proje ve geoteknik etüt raporu.</p></div><div><strong>Mevcut yapı</strong><p>Varsa eski statik proje, rölöve ve hasar fotoğrafları.</p></div><div><strong>Endüstriyel tesis</strong><p>Makine listesi, ekipman yükleri ve yerleşim planı.</p></div><div><strong>Revizyon / güçlendirme</strong><p>Planlanan değişikliklerin özeti ve mevcut teknik dokümanlar.</p></div></div></section>
     <div className="contact-links"><Link href="/hizmetler">Mühendislik hizmetleri</Link><Link href="/rehber">Teknik rehberler</Link><Link href="/bursa">Bursa ilçe rehberleri</Link></div>
   </section>;

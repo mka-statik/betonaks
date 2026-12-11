@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import { articles, getArticle } from '@/lib/articles-all';
 import { SITE } from '@/lib/site';
 import { buildMetadata, articleJsonLd, breadcrumbJsonLd } from '@/lib/seo';
-import { ContentImage, getVisual } from '@/lib/visuals';
+import { ContentImage, getVisual, getSecondaryVisual } from '@/lib/visuals';
 
 export const dynamicParams = false;
 export function generateStaticParams() { return articles.map((article) => ({ slug: article.slug })); }
@@ -22,7 +22,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     <p className="eyebrow">{article.category} · BETON AKS</p><h1>{article.title}</h1><p className="lead">{article.intro}</p>
     <ContentImage visual={getVisual(article.slug,article.category)} priority />
     <p className="notice">Bu içerik genel mühendislik bilgilendirmesidir. Proje kararları; yapıya ait veriler, güncel mevzuat ve yetkin mühendislik değerlendirmesiyle verilmelidir.</p>
-    {article.sections.map(section=><section key={section.heading}><h2>{section.heading}</h2>{section.paragraphs.map(paragraph=><p key={paragraph}>{paragraph}</p>)}</section>)}
+    {article.sections.map((section,index)=><div key={section.heading}><section><h2>{section.heading}</h2>{section.paragraphs.map(paragraph=><p key={paragraph}>{paragraph}</p>)}</section>{index===1 && <ContentImage visual={getSecondaryVisual(article.slug,article.category)} />}</div>)}
     <section><h2>MKA Statik ile betonarme proje çalışmaları</h2><p>MKA Statik Proje Ofisi, Bursa merkezli olarak betonarme yapıların statik proje, taşıyıcı sistem tasarımı ve mevcut yapı değerlendirme süreçlerinde mühendislik hizmetleri sunar. Her yapının mimari, geoteknik ve kullanım koşulları kendi özelinde ele alınmalıdır.</p><p><a href="tel:+905365930955">0536 593 09 55</a></p><p><a href="/iletisim">Proje ve mühendislik hizmetleri hakkında iletişime geçin.</a></p></section>
     {article.sources && article.sources.length>0 && <aside className="related"><h2>Teknik ve yerel kaynaklar</h2><ul>{article.sources.map(source=><li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a></li>)}</ul></aside>}
     {related.length>0 && <aside className="related"><h2>İlgili teknik rehberler</h2><ul>{related.map(item=><li key={item.slug}><a href={'/rehber/'+item.slug}>{item.title}</a></li>)}</ul></aside>}

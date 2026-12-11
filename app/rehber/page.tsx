@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { articles } from '@/lib/articles-all';
 import { SITE } from '@/lib/site';
 import { buildMetadata } from '@/lib/seo';
-import { ContentImage, getVisual } from '@/lib/visuals';
+import { ContentImage, getVisual, getSecondaryVisual } from '@/lib/visuals';
 
 export const metadata: Metadata = buildMetadata({
   title: 'Betonarme Statik Proje Teknik Rehberleri',
@@ -20,6 +20,7 @@ export default function GuideIndexPage() {
     <ContentImage visual={getVisual('rehber','betonarme')} priority />
     <p className="guide-index-intro">Bu rehberler; yapı sahipleri, mimarlar, teknik ekipler ve mühendislik öğrencileri için hazırlanmıştır. Her içerik genel teknik bilgi sunar. Gerçek projelerde tasarım kararları, yapıya ait mimari ve geoteknik veriler ile yürürlükteki mevzuat esas alınarak verilmelidir.</p>
     <p className="guide-index-intro"><Link href="/hizmetler">Betonarme statik proje ve mühendislik hizmetlerinin kapsamını inceleyin.</Link></p>
+    <ContentImage visual={getSecondaryVisual('teknik rehber','temel')} />
     <div className="guide-category-list" aria-label="Rehber kategorileri">{categories.map(category=><span key={category}>{category}</span>)}</div>
     <div className="guide-grid">{articles.map(article=><article className="guide-card" key={article.slug}><p className="guide-card-category">{article.category}</p><h2><Link href={'/rehber/'+article.slug}>{article.title}</Link></h2><p>{article.description}</p><Link className="guide-card-link" href={'/rehber/'+article.slug}>Teknik rehberi incele →</Link></article>)}</div>
     <aside className="guide-contact"><h2>Betonarme statik proje desteği</h2><p>Yeni yapıların taşıyıcı sistem tasarımı veya mevcut betonarme yapıların teknik değerlendirmesi için MKA Statik Proje Ofisi ile iletişime geçin. Bursa merkezli mühendislik hizmetleri proje verileri üzerinden değerlendirilir.</p><a href="tel:+905365930955">0536 593 09 55</a></aside>

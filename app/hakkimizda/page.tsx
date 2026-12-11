@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { buildMetadata } from '@/lib/seo';
-import { ContentImage, getVisual } from '@/lib/visuals';
+import { ContentImage, getVisual, getSecondaryVisual } from '@/lib/visuals';
 
 export const metadata: Metadata = buildMetadata({
   title: 'Hakkımızda – MKA Statik Proje Ofisi',
@@ -25,6 +25,7 @@ export default function AboutPage() {
     <section><h2>Hizmet alanlarımız</h2><p>Statik proje ve yapı mühendisliği çalışmalarımızı dört ana başlık altında topluyoruz. Aşağıdaki başlıklar hizmet kapsamımızı tanıtır; her işin teknik içeriği yapının verilerine göre ayrıca belirlenir.</p>
       <div className="service-category-grid">{serviceGroups.map(group=><section className="service-category-card" key={group.title}><h3>{group.title}</h3><ul>{group.items.map(item=><li key={item}>{item}</li>)}</ul></section>)}</div>
     </section>
+    <ContentImage visual={getSecondaryVisual('hakkimizda','endüstriyel yapı')} />
     <section><h2>Mesleki gelişim</h2><div className="about-timeline">
       <div><span>2011–2016</span><h3>İnşaat Mühendisliği eğitimi</h3><p>Ömer Halisdemir Üniversitesi bünyesinde yapı, taşıyıcı sistem ve mühendislik alanlarında akademik temel oluşturuldu.</p></div>
       <div><span>2016</span><h3>Mesleki başlangıç</h3><p>Proje, tasarım ve saha uygulamalarına yönelik mesleki çalışma dönemi başladı.</p></div>

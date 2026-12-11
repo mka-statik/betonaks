@@ -3,7 +3,7 @@ import { SITE } from '@/lib/site';
 import { services, getService } from '@/lib/services';
 import { getArticle } from '@/lib/articles-all';
 import { buildMetadata, breadcrumbJsonLd } from '@/lib/seo';
-import { ContentImage, getVisual } from '@/lib/visuals';
+import { ContentImage, getVisual, getSecondaryVisual } from '@/lib/visuals';
 
 export const dynamicParams = false;
 export function generateStaticParams() { return services.map((service) => ({ slug: service.slug })); }
@@ -24,7 +24,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     <p className="eyebrow">MKA STATİK · BETONARME MÜHENDİSLİĞİ</p><h1>{service.title}</h1><p className="lead">{service.intro}</p>
     <ContentImage visual={getVisual(service.slug,service.title)} priority />
     <p className="notice">Hizmet kapsamı, proje belgeleri ve teknik girdiler incelendikten sonra yapı özelinde belirlenir. Tasarım kararları yürürlükteki mevzuat ve yetkin mühendislik değerlendirmesi esas alınarak oluşturulur.</p>
-    {service.sections.map(section=><section key={section.heading}><h2>{section.heading}</h2>{section.paragraphs.map(paragraph=><p key={paragraph}>{paragraph}</p>)}</section>)}
+    {service.sections.map((section,index)=><div key={section.heading}><section><h2>{section.heading}</h2>{section.paragraphs.map(paragraph=><p key={paragraph}>{paragraph}</p>)}</section>{index===1 && <ContentImage visual={getSecondaryVisual(service.slug,service.title)} />}</div>)}
     <section><h2>Proje hakkında görüşme</h2><p>Yapı türünü, çalışma kapsamını ve mevcut teknik belgeleri paylaşarak mühendislik hizmetinin kapsamı hakkında ön değerlendirme talep edebilirsiniz.</p><p><a href="tel:+905365930955">0536 593 09 55</a></p><p><a href="https://wa.me/905365930955" target="_blank" rel="noopener noreferrer">WhatsApp üzerinden iletişim</a></p></section>
     {relatedGuides.length>0 && <aside className="related"><h2>İlgili teknik rehberler</h2><ul>{relatedGuides.map(item=><li key={item.slug}><a href={'/rehber/'+item.slug}>{item.title}</a></li>)}</ul></aside>}
     {related.length>0 && <aside className="related"><h2>İlgili mühendislik hizmetleri</h2><ul>{related.map(item=><li key={item.slug}><a href={'/hizmetler/'+item.slug}>{item.title}</a></li>)}</ul></aside>}
