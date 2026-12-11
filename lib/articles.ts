@@ -2,12 +2,12 @@ export type Article = { slug:string; title:string; description:string; category:
 export const articles: Article[] = [
 {
 slug:'betonarme-yapi-nedir',
-title:'Betonarme Yapı Nedir? Temel İlkeler ve Taşıyıcı Sistem Mantığı',
-description:'Betonarme yapıların nasıl çalıştığını, beton ve donatının görevlerini, yük aktarımını ve taşıyıcı sistem bileşenlerini mühendislik yaklaşımıyla öğrenin.',
+title:'Betonarme Statik Proje Nedir? Taşıyıcı Sistem ve Tasarımın Temel İlkeleri',
+description:'Betonarme statik projenin yapı güvenliğindeki rolünü; beton, donatı, yük yolu ve taşıyıcı sistem bileşenleri üzerinden inceleyin.',
 category:'Betonarme Yapı Mühendisliğine Giriş',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Betonarme yapı, betonun basınç etkisindeki kapasitesi ile çeliğin çekme etkisindeki kapasitesinden birlikte yararlanan kompozit bir taşıyıcı sistemdir. Sistemin güvenilirliği yalnızca eleman dayanımına değil; yüklerin temelden zemine kadar kesintisiz ve kontrollü aktarılmasına bağlıdır.',
+dateModified:'2026-12-12',
+intro:'Betonarme statik proje, bir yapının düşey ve yatay etkiler altında güvenli davranmasını sağlayacak taşıyıcı sistemin mühendislik esaslarıyla tasarlanmasını kapsar. Beton ve donatının birlikte çalışması, yüklerin döşemelerden düşey taşıyıcılara, temellere ve zemine aktarılması bu tasarımın temelini oluşturur. Proje kararları yalnızca eleman dayanımına değil, sistem bütünlüğüne, rijitliğe, sünekliğe ve uygulama detaylarına dayanır.',
 sections:[
 {
 heading:'Beton ve donatı neden birlikte kullanılır?',
@@ -34,12 +34,12 @@ related:['betonarme-yapi-elemanlari','betonarme-tasiyici-sistemler','betonarme-s
 },
 {
 slug:'betonarme-yapi-elemanlari',
-title:'Betonarme Yapı Elemanları: Döşeme, Kiriş, Kolon, Perde ve Temel',
-description:'Betonarme yapılardaki döşeme, kiriş, kolon, perde ve temel elemanlarının görevlerini ve birlikte çalışma prensiplerini açıklayan teknik rehber.',
+title:'Betonarme Yapı Elemanları ve Statik Projede Görevleri: Döşeme, Kiriş, Kolon, Perde ve Temel',
+description:'Betonarme statik projede döşeme, kiriş, kolon, perde ve temellerin görevlerini, yük aktarımını ve birlikte çalışma koşullarını öğrenin.',
 category:'Taşıyıcı Sistem Elemanları',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Betonarme bir yapının davranışı, tek tek elemanların kapasitesinden çok bu elemanların oluşturduğu sistemin birlikte çalışmasına bağlıdır. Her eleman farklı iç kuvvetleri karşılar ve yük aktarım zincirinde belirli bir rol üstlenir.',
+dateModified:'2026-12-12',
+intro:'Betonarme statik projede döşeme, kiriş, kolon, perde ve temel elemanları birbirinden bağımsız parçalar olarak değil, kesintisiz bir yük aktarım sisteminin bileşenleri olarak tasarlanır. Her elemanın taşıdığı iç kuvvetler, rijitliği ve diğer elemanlarla bağlantısı yapı davranışını etkiler. Bu nedenle eleman boyutlandırması, taşıyıcı sistemin bütünü ve mimari düzenle birlikte değerlendirilmelidir.',
 sections:[
 {
 heading:'Döşemeler',
@@ -66,12 +66,12 @@ related:['betonarme-yapi-nedir','betonarme-tasiyici-sistemler','betonarme-temel-
 },
 {
 slug:'betonarme-statik-proje-sureci',
-title:'Betonarme Statik Proje Süreci: Verilerden Uygulama Paftalarına',
-description:'Betonarme statik proje hazırlama aşamalarını; proje girdileri, taşıyıcı sistem seçimi, analiz, boyutlandırma, detaylandırma ve koordinasyon adımlarıyla inceleyin.',
+title:'Betonarme Statik Proje Hazırlama Süreci: Verilerden Uygulama Paftalarına',
+description:'Betonarme statik proje aşamalarını; proje girdileri, taşıyıcı sistem seçimi, analiz, boyutlandırma, detaylandırma ve disiplin koordinasyonuyla inceleyin.',
 category:'Statik Proje ve Dokümantasyon',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Betonarme statik proje, yalnızca analiz programında model kurup donatı sonuçları almak değildir. Mimari ve geoteknik girdilerin doğrulanmasıyla başlayan; taşıyıcı sistem kararları, hesap, detaylandırma, disiplin koordinasyonu ve uygulama dokümantasyonuyla tamamlanan bütünleşik bir mühendislik sürecidir.',
+dateModified:'2026-12-12',
+intro:'Betonarme statik proje hazırlığı, mimari ve geoteknik verilerin incelenmesiyle başlar; taşıyıcı sistem kararları, hesap modeli, analiz, eleman tasarımı ve uygulama paftalarıyla ilerler. Sürecin her aşamasında yük aktarımının sürekliliği, yönetmelik koşulları, yapım uygulanabilirliği ve diğer proje disiplinleriyle uyum kontrol edilir. Analiz yazılımı bu sürecin bir aracıdır; mühendislik kararlarının ve model doğrulamasının yerini tutmaz.',
 sections:[
 {
 heading:'Proje girdilerinin doğrulanması',
@@ -103,12 +103,12 @@ related:['betonarme-yapi-nedir','betonarme-yapi-elemanlari','betonarme-tasiyici-
 },
 {
 slug:'betonarme-tasiyici-sistemler',
-title:'Betonarme Taşıyıcı Sistemler: Çerçeve, Perde ve Karma Sistemler',
-description:'Betonarme çerçeve, perde ve birleşik taşıyıcı sistemlerin yük aktarımı, rijitlik, süneklik ve mimari koordinasyon açısından nasıl değerlendirildiğini öğrenin.',
+title:'Betonarme Taşıyıcı Sistem Tasarımı: Çerçeve, Perde ve Karma Sistem Kararları',
+description:'Betonarme statik projede çerçeve, perde ve karma sistemlerin rijitlik, dayanım, süneklik, yük aktarımı ve mimari uyum açısından seçimini değerlendirin.',
 category:'Taşıyıcı Sistem Tasarımı',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Betonarme taşıyıcı sistem seçimi, mimari plan üzerinde kolon ve kiriş yerleştirmekten ibaret değildir. Sistem; düşey ve yatay yükleri güvenli biçimde temele aktarmalı, yeterli dayanım ve rijitlik sağlamalı, deprem etkisinde öngörülen davranışı gösterecek şekilde düzenlenmelidir.',
+dateModified:'2026-12-12',
+intro:'Betonarme taşıyıcı sistem tasarımı, yapının düşey yüklerini ve deprem gibi yatay etkileri güvenli biçimde temele aktaracak sistemin belirlenmesidir. Çerçeve, perde ve karma sistem seçenekleri; yapı geometrisi, kat adedi, açıklıklar, rijitlik dağılımı, burulma davranışı ve mimari gereksinimler birlikte ele alınarak karşılaştırılır. Doğru sistem kararı, analiz sonuçlarından önce verilen temel statik proje kararlarından biridir.',
 sections:[
 {
 heading:'Taşıyıcı sistem neyi ifade eder?',
@@ -140,12 +140,12 @@ related:['betonarme-yapi-nedir','betonarme-yapi-elemanlari','betonarme-deprem-ta
 },
 {
 slug:'betonarme-temel-sistemleri',
-title:'Betonarme Temel Sistemleri: Tekil, Sürekli, Radye ve Kazıklı Temeller',
-description:'Betonarme temel türlerini zemin koşulları, taşıma gücü, oturma, yük aktarımı ve yapı özellikleri çerçevesinde karşılaştırın.',
+title:'Betonarme Temel Sistemi Tasarımı: Zemin Verileri, Radye ve Tekil Temeller',
+description:'Betonarme statik projede temel seçimini zemin etüdü, taşıma gücü, oturma, üst yapı yükleri ve temel-zemin etkileşimiyle birlikte ele alın.',
 category:'Geoteknik ve Temel Sistemleri',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Temel sistemi, üst yapıdan gelen düşey ve yatay etkileri zemin ortamına aktarır. Temel seçimi yalnızca kolon yüküne veya zemin emniyet gerilmesine bakılarak yapılamaz; zemin profili, oturma, yeraltı suyu, komşu yapılar ve deprem etkileri birlikte değerlendirilmelidir.',
+dateModified:'2026-12-12',
+intro:'Betonarme temel sistemi tasarımı, üst yapıdan gelen kuvvetlerin zemin ortamına güvenli ve kabul edilebilir deformasyonlarla aktarılmasını amaçlar. Tekil, sürekli, radye veya kazıklı temel seçenekleri; geoteknik rapor, yük düzeni, yeraltı suyu, oturma koşulları ve komşu yapı etkileri birlikte değerlendirilerek belirlenir. Temel hesabı, üst yapı analizinden bağımsız düşünülemez; taşıyıcı sistem ve zemin koşulları arasında tutarlı bir tasarım yaklaşımı gerekir.',
 sections:[
 {
 heading:'Temel tasarımının girdileri',
@@ -177,12 +177,12 @@ related:['betonarme-yapi-elemanlari','betonarme-statik-proje-sureci','betonarme-
 },
 {
 slug:'betonarme-deprem-tasarimi',
-title:'Betonarme Yapılarda Deprem Tasarımı: Davranış, Süneklik ve Düzensizlikler',
-description:'Betonarme yapıların deprem etkisindeki davranışını, süneklik yaklaşımını, rijitlik dağılımını ve yapısal düzensizliklerin tasarıma etkisini inceleyin.',
+title:'Betonarme Statik Projede Deprem Tasarımı: Süneklik, Rijitlik ve Düzensizlikler',
+description:'Betonarme statik projede deprem etkilerinin, taşıyıcı sistem davranışının, sünekliğin, kat ötelemelerinin ve yapısal düzensizliklerin tasarıma etkisini öğrenin.',
 category:'Deprem Mühendisliği',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Deprem tasarımı, yapının yalnızca belirli bir yatay kuvvete karşı boyutlandırılması değildir. Deprem sırasında oluşan atalet kuvvetleri, kat ötelenmeleri, burulma, ikinci mertebe etkileri ve elemanların çevrimsel davranışı bir sistem olarak değerlendirilir.',
+dateModified:'2026-12-12',
+intro:'Betonarme statik projede deprem tasarımı, yapının yalnızca yatay kuvvetlere karşı dayanımını değil, deprem sırasında göstereceği bütünsel davranışı da kapsar. Kütle ve rijitlik dağılımı, burulma, kat ötelemeleri, ikinci mertebe etkileri ve elemanların çevrimsel davranışı birlikte değerlendirilir. Taşıyıcı sistem düzeni ve detaylandırma kararları, hedeflenen dayanım ve sünekliğin sağlanmasında belirleyicidir.',
 sections:[
 {
 heading:'Deprem etkisi ve atalet kuvvetleri',
@@ -214,12 +214,12 @@ related:['betonarme-tasiyici-sistemler','betonarme-yapi-elemanlari','betonarme-y
 },
 {
 slug:'betonarme-yonetmelikler',
-title:'Betonarme Tasarımında Yönetmelik ve Standartlar: TBDY, TS 500 ve İlgili Esaslar',
-description:'Türkiye\'de betonarme yapı tasarımında TBDY 2018, TS 500 ve ilgili standartların rollerini, kapsamlarını ve birlikte kullanımını açıklayan rehber.',
+title:'Betonarme Statik Projede Yönetmelik ve Standartlar: TBDY, TS 500 ve Tasarım Esasları',
+description:'Betonarme statik proje hazırlanırken deprem, betonarme tasarım, yükler ve malzeme koşulları için kullanılan temel yönetmelik ve standartları inceleyin.',
 category:'Yönetmelikler ve Standartlar',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Betonarme proje hazırlanırken tek bir doküman yeterli değildir. Deprem etkilerinin belirlenmesi, betonarme elemanların boyutlandırılması, malzeme özellikleri ve yüklerin tanımlanması farklı mevzuat ve standartların birlikte okunmasını gerektirir.',
+dateModified:'2026-12-12',
+intro:'Betonarme statik proje hazırlanırken tasarım kabulleri, yük tanımları, malzeme özellikleri, analiz yöntemleri ve detaylandırma kuralları yürürlükteki mevzuat çerçevesinde belirlenir. Türkiye\'de deprem etkileri ve taşıyıcı sistem koşulları için TBDY, betonarme elemanların tasarımı için TS 500 ve ilgili diğer standartlar birlikte değerlendirilir. Proje başlangıcında uygulanacak güncel baskıların ve mevzuat değişikliklerinin resmi kaynaklardan doğrulanması gerekir.',
 sections:[
 {
 heading:'TBDY 2018\'in rolü',
@@ -251,12 +251,12 @@ related:['betonarme-statik-proje-sureci','betonarme-deprem-tasarimi','betonarme-
 },
 {
 slug:'betonarme-donati-detaylari',
-title:'Betonarme Donatı Detaylandırması: Pas Payı, Kenetlenme ve Bindirme',
-description:'Betonarme donatı detaylarının aderans, kenetlenme, bindirme, pas payı, sargılama ve uygulanabilirlik bakımından neden kritik olduğunu öğrenin.',
+title:'Betonarme Statik Projede Donatı Detaylandırması: Kenetlenme, Bindirme ve Pas Payı',
+description:'Betonarme statik projede donatı düzeninin aderans, kenetlenme, bindirme, sargılama, pas payı ve sahada uygulanabilirlik açısından önemini inceleyin.',
 category:'Uygulama ve Detaylandırma',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Betonarme elemanların hesapla bulunan kapasitesinin sahada gerçekleşmesi, donatının projede doğru tarif edilmesine ve uygulamada doğru yerleştirilmesine bağlıdır. Detaylandırma; yalnızca demir çapı ve aralığı yazmak değil, kuvvet aktarımını güvenilir kılan geometrik ve yapım koşullarını tanımlamaktır.',
+dateModified:'2026-12-12',
+intro:'Betonarme statik projede hesaplanan kesit kapasitesinin sahada elde edilebilmesi, donatının doğru konumlandırılmasına ve detayların eksiksiz tarif edilmesine bağlıdır. Kenetlenme, bindirme, etriye düzeni, sargılama ve pas payı gibi koşullar kuvvet aktarımını, sünekliği ve dayanıklılığı etkiler. Donatı paftaları yalnızca miktar bilgisi vermemeli; imalat ve uygulama sırasında doğru yerleşimi mümkün kılmalıdır.',
 sections:[
 {
 heading:'Donatı ve aderans ilişkisi',
@@ -288,12 +288,12 @@ related:['betonarme-yapi-elemanlari','betonarme-statik-proje-sureci','betonarme-
 },
 {
 slug:'betonarme-dosme-sistemleri',
-title:'Betonarme Döşeme Sistemleri: Kirişli, Kirişsiz ve Tek-Çift Doğrultulu Döşemeler',
-description:'Betonarme döşeme sistemlerinin çalışma yönünü, yük aktarımını, sehim, zımbalama ve mimari açıklıklarla ilişkisini inceleyin.',
+title:'Betonarme Statik Projede Döşeme Sistemleri: Kirişli, Kirişsiz ve Plak Tasarımı',
+description:'Betonarme döşeme sistemlerinin statik proje kapsamında yük aktarımı, çalışma yönü, sehim, zımbalama ve mimari açıklıklarla ilişkisini değerlendirin.',
 category:'Betonarme Eleman Tasarımı',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Döşeme sistemi seçimi açıklıklar, kullanım yükleri, mimari düzen, tesisat geçişleri ve taşıyıcı sistemle birlikte ele alınır. Döşemenin nasıl çalıştığı, yüklerin hangi elemanlara ve hangi doğrultularda aktarıldığını belirler.',
+dateModified:'2026-12-12',
+intro:'Betonarme statik projede döşeme sistemi seçimi; açıklıklar, kullanım yükleri, mimari düzen, tesisat geçişleri ve düşey taşıyıcıların yerleşimiyle birlikte yapılır. Kirişli, kirişsiz veya farklı plak çözümlerinde yüklerin hangi doğrultuda ve hangi elemanlara aktarıldığı belirlenmelidir. Eğilme dayanımının yanında sehim, çatlak, titreşim ve gerekli durumlarda zımbalama kontrolleri de tasarımın parçasıdır.',
 sections:[
 {
 heading:'Döşeme davranışının temelleri',
@@ -325,12 +325,12 @@ related:['betonarme-yapi-elemanlari','betonarme-tasiyici-sistemler','betonarme-d
 },
 {
 slug:'betonarme-kolon-tasarimi',
-title:'Betonarme Kolon Tasarımı: Eksenel Yük, Eğilme ve Deprem Detaylandırması',
-description:'Betonarme kolonların eksenel yük-moment etkileşimi, çift eksenli eğilme, boyuna ve enine donatı tasarımı, narinlik kontrolü, P-Delta etkileri, kolon-kiriş birleşimi ve saha denetimi konularını kapsamlı biçimde ele alan teknik rehber.',
+title:'Betonarme Kolon Tasarımı: Statik Projede Eksenel Kuvvet, Eğilme ve Narinlik',
+description:'Betonarme kolonların eksenel kuvvet-moment etkileşimi, iki eksenli eğilme, narinlik, P-Delta etkileri ve deprem detaylandırmasını inceleyin.',
 category:'Betonarme Eleman Tasarımı',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Kolonlar, betonarme yapılarda düşey yükleri üst katlardan alt katlara ve temele aktaran temel düşey taşıyıcı elemanlardır. Deprem etkisinde ise yatay kuvvetleri karşılayarak sistemin yan deformasyonunu kontrol altına alırlar. Kolon tasarımı, eksenel yük ve eğilme momentinin birlikte oluşturduğu N-M etkileşimi merkezinde değerlendirilmelidir.',
+dateModified:'2026-12-12',
+intro:'Betonarme kolon tasarımı, düşey yüklerin temele aktarılmasının yanı sıra yatay etkiler altında taşıyıcı sistemin dayanım ve stabilitesinin korunmasını hedefler. Eksenel kuvvet ile eğilme momentlerinin etkileşimi, iki eksenli davranış, narinlik ve ikinci mertebe etkileri birlikte değerlendirilir. Kolon kesiti ve donatı düzeni belirlenirken katlar boyunca düşey süreklilik, kiriş-kolon birleşimleri ve deprem detaylandırma koşulları da kontrol edilmelidir.',
 sections:[
 {
 heading:'N-M etkileşimi ve eksenel yük düzeyi',
@@ -367,12 +367,12 @@ related:['betonarme-yapi-elemanlari','betonarme-donati-detaylari','betonarme-dep
 },
 {
 slug:'betonarme-kiris-tasarimi',
-title:'Betonarme Kiriş Tasarımı: Eğilme, Kesme, Burulma ve Donatı Detayları',
-description:'Betonarme kirişlerin yük aktarımı, eğilme ve kesme tasarımı, burulma davranışı, sehim ve çatlak kontrolleri, birleşim detayları ile donatı kurallarını kapsamlı biçimde ele alan teknik rehber.',
+title:'Betonarme Kiriş Tasarımı: Statik Projede Eğilme, Kesme ve Burulma Kontrolleri',
+description:'Betonarme kirişlerin yük aktarımı, eğilme, kesme, burulma, sehim, çatlak ve kiriş-kolon birleşim detaylarının tasarımını ele alın.',
 category:'Betonarme Eleman Tasarımı',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Kirişler, döşeme ve duvar yüklerini toplayarak kolon ve perdere aktaran yatay eğilme elemanlarıdır. Tasarımı; eğilme momenti, kesme kuvveti, burulma momenti ve hizmet koşulu kontrollerini birlikte değerlendiren bütüncül bir yaklaşım gerektirir. Kiriş davranışı, açıklık, kesit geometrisi, malzeme özellikleri ve mesnet koşullarının birbiriyle etkileşimine bağlıdır.',
+dateModified:'2026-12-12',
+intro:'Betonarme kiriş tasarımı, döşeme ve diğer elemanlardan gelen etkilerin kolon ve perdelere güvenli biçimde aktarılmasını sağlar. Eğilme momenti, kesme kuvveti ve gerekli durumlarda burulma etkileri; sehim, çatlak ve donatı detaylandırma koşullarıyla birlikte incelenir. Deprem tasarımında kiriş uç bölgelerinin sünek davranışı ve kiriş-kolon birleşimlerinin kuvvet aktarım kapasitesi ayrıca önem taşır.',
 sections:[
 {
 heading:'Yük aktarımı ve kiriş davranışı',
@@ -409,12 +409,12 @@ related:['betonarme-yapi-elemanlari','betonarme-dosme-sistemleri','betonarme-don
 },
 {
 slug:'betonarme-perde-tasarimi',
-title:'Betonarme Perde Duvar Tasarımı: Yerleşim, Rijitlik, Gövde ve Temel Bağlantısı',
-description:'Betonarme perde duvarların yerleşimi, rijitlik ve burulma davranışı, gövde donatısı, kesme tasarımı, uç ve sınır elemanları, bağ kirişleri ile temel bağlantısı konularını ele alan teknik rehber.',
+title:'Betonarme Perde Tasarımı: Statik Projede Yerleşim, Rijitlik ve Kesme Güvenliği',
+description:'Betonarme perdelerin taşıyıcı sistem içindeki yerleşimini, rijitlik ve burulma davranışını, gövde donatısını, sınır elemanlarını ve temel bağlantısını inceleyin.',
 category:'Taşıyıcı Sistem Tasarımı',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Perde duvarlar, betonarme yapılarda yatay rijitlik ve dayanım sağladığı gibi düşey yükleri de taşıyabilen dikdörtgen kesitli düşey elemanlardır. Deprem etkisinde enerji sönümleme ve kat ötelenmelerini kontrol altına alma konusunda çerçeve sistemlere göre belirgin üstünlüğe sahiptirler. Perde tasarımı, sistem genelindeki davranışı ve eleman kapasitesini birlikte değerlendiren bütüncül bir yaklaşım gerektirir.',
+dateModified:'2026-12-12',
+intro:'Betonarme perde tasarımı, yapının yatay rijitlik ve dayanım gereksinimlerinin karşılanmasında önemli bir statik proje çalışmasıdır. Perde konumu ve sürekliliği, plan düzlemindeki burulma davranışını ve kuvvet dağılımını etkiler. Kesme ve eğilme kontrollerinin yanı sıra gövde donatısı, sınır elemanları, bağ kirişleri ve perde-temel bağlantısı bir bütün olarak tasarlanmalıdır.',
 sections:[
 {
 heading:'Perde yerleşimi ve sistem etkisi',
@@ -451,12 +451,12 @@ related:['betonarme-tasiyici-sistemler','betonarme-yapi-elemanlari','betonarme-d
 },
 {
 slug:'betonarme-analiz-modeli',
-title:'Betonarme Yapı Analiz Modeli: Idealizasyon, Mesh, Doğrulama ve Raporlama',
-description:'Betonarme yapıların analiz modelinin kurulması, idealizasyon kararları, geometri ve rijitlik tanımları, kütle ve yük birleşimleri, mesnet ve zemin-yapı etkileşimi, diyafram ve FEM mesh stratejileri ile model doğrulama ve raporlama konularını ele alan rehber.',
+title:'Betonarme Yapı Analiz Modeli: Statik Projede Modelleme ve Doğrulama',
+description:'Betonarme statik proje analiz modelinde geometri, rijitlik, yükler, kütle, mesnetler, diyafram, sonlu eleman ağı ve sonuç doğrulamasını inceleyin.',
 category:'Statik Proje ve Dokümantasyon',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Betonarme yapı analizi, gerçek yapının matematiksel ve sayısal bir temsilini oluşturmayı gerektirir. Model idealizasyonu, analiz sonuçlarının güvenilirliğini doğrudan etkiler; çünkü yanlış veya eksik bir model, doğru çözücü algoritma ile dahi hatalı sonuçlar üretebilir. Bu makale, analiz modelinin kurulmasından doğrulama ve raporlamaya kadar uzanan süreci kapsamlı biçimde ele alır.',
+dateModified:'2026-12-12',
+intro:'Betonarme statik proje analiz modeli, gerçek yapının davranışını temsil etmek üzere kurulan matematiksel ve sayısal sistemdir. Eleman idealizasyonları, kesit ve malzeme tanımları, mesnet koşulları, kütle ve yük kabulleri ile diyafram yaklaşımı sonuçları doğrudan etkiler. Modelin güvenilirliği yalnızca yazılım çözümüne değil; denge kontrollerine, deformasyonların ve iç kuvvet dağılımlarının mühendislik açısından doğrulanmasına bağlıdır.',
 sections:[
 {
 heading:'Model idealizasyonu ve sadeleştirme prensipleri',
@@ -493,12 +493,12 @@ related:['betonarme-statik-proje-sureci','betonarme-tasiyici-sistemler','betonar
 },
 {
 slug:'mevcut-betonarme-bina-performans-analizi',
-title:'Mevcut Betonarme Bina Performans Analizi: Rölöve, Modelleme ve Değerlendirme',
-description:'Mevcut betonarme binaların performans analizinde rölöve çalışması, bilgi düzeyi, karot ve donatı tespiti, modelleme, doğrusal ve doğrusal olmayan analiz yöntemleri, hasar değerlendirme ve raporlama süreçlerini ele alan teknik rehber.',
+title:'Mevcut Betonarme Bina Performans Analizi ve Statik Değerlendirme Süreci',
+description:'Mevcut betonarme binalarda rölöve, malzeme ve donatı tespiti, modelleme, performans analizi, hasar değerlendirmesi ve raporlama aşamalarını öğrenin.',
 category:'Mevcut Yapı Değerlendirme',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Mevcut betonarme binaların performans değerlendirmesi, yeni yapı tasarımından farklı bir bilgi yapısı ve metodoloji gerektirir. Yapının yaşı, mevcut hasar durumu, malzeme gerçek dayanımı, donatı detaylandırması ve geçmiş müdahaleler analiz sürecini etkiler. Bu makale, rölöveden raporlamaya uzanan değerlendirme zincirinin her aşamasını ele alır.',
+dateModified:'2026-12-12',
+intro:'Mevcut betonarme binaların performans analizi, yeni yapı statik projesinden farklı olarak yapının fiili durumunun ve mevcut malzeme özelliklerinin belirlenmesini gerektirir. Rölöve, hasar gözlemi, beton ve donatı bilgileri, geçmiş müdahaleler ve geoteknik veriler değerlendirme modelinin temel girdileridir. Analiz yöntemi ve performans hedefi ilgili mevzuata göre belirlenir; sonuçlar yapının kullanım ve güçlendirme kararlarına teknik dayanak oluşturur.',
 sections:[
 {
 heading:'Mevcut bina rölövesi ve geometrik veri toplama',
@@ -535,12 +535,12 @@ related:['betonarme-statik-proje-sureci','betonarme-deprem-tasarimi','betonarme-
 },
 {
 slug:'betonarme-guclendirme-yontemleri',
-title:'Betonarme Güçlendirme Yöntemleri: Kolon Mantolama, Perde İlavesi ve FRP',
-description:'Betonarme yapıların güçlendirilmesinde ihtiyacın belirlenmesi, kolon ve kiriş mantolama, perde ilavesi, çelik ve FRP ile güçlendirme, temel güçlendirme, yük aktarımı, uygulama sırası ve doğrulama konularını ele alan teknik rehber.',
+title:'Betonarme Bina Güçlendirme Projesi: Mantolama, Perde İlavesi ve FRP',
+description:'Betonarme güçlendirme projesinde performans ihtiyacının belirlenmesini, mantolama, perde, çelik ve FRP çözümlerini ve uygulama kontrollerini inceleyin.',
 category:'Güçlendirme ve Onarım',
 datePublished:'2026-12-11',
-dateModified:'2026-12-11',
-intro:'Betonarme yapıların güçlendirilmesi, mevcut taşıyıcı sistemin yetersiz kalan kapasitesini artırmak veya hasarlı elemanları onararak performansı yeniden hedeflenen seviyeye taşımak amacıyla uygulanan mühendislik müdahaleleridir. Güçlendirme tasarımı, mevcut yapının gerçek koşullarını doğru tespit etmeyi, uygun güçlendirme stratejisini seçmeyi ve uygulama kalitesini güvence altına almayı gerektirir.',
+dateModified:'2026-12-12',
+intro:'Betonarme bina güçlendirme projesi, mevcut taşıyıcı sistemin belirlenen performans hedefini karşılayabilmesi için gerekli müdahalelerin analiz ve tasarımla tanımlanmasını kapsar. Kolon veya kiriş mantolama, yeni perde eklenmesi, çelik elemanlar ve FRP gibi yöntemler yapının zayıflıkları, mimari kısıtları ve uygulama koşulları dikkate alınarak değerlendirilir. Güçlendirme kararı, mevcut binanın performans analizi ve bütün sistemin yeniden kontrolü üzerine kurulmalıdır.',
 sections:[
 {
 heading:'Güçlendirme ihtiyacının belirlenmesi',
