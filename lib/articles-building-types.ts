@@ -826,7 +826,7 @@ export const buildingTypeArticles: Article[] = [
     ],
     sources: [
       { label: "Bursa Yatırım Destek Ofisi – Kestel ve Barakfakih OSB sektör bilgileri", url: "https://bursainvest.gov.tr/tr/yatirim-bolgeleri/organize-sanayi-bolgeleri/" },
-      { label: "Barakfakih OSB – Firma rehberi", url: "https://bosab.org.tr/firma-rehberi" }
+      { label: "Barakfakih OSB – Firma rehberi", url: "https://www.bosab.org.tr/company_directory" }
     ],
     related: ["betonarme-fabrika-statik-projesi", "betonarme-atolye-statik-projesi", "betonarme-depo-lojistik-yapi-statik-projesi", "betonarme-statik-proje-sureci"]
   },
@@ -1027,7 +1027,6 @@ export const buildingTypeArticles: Article[] = [
     ],
     sources: [
       { label: "Bursa Yatırım Destek Ofisi – Mustafakemalpaşa OSB ve Mermerciler OSB", url: "https://bursainvest.gov.tr/tr/yatirim-bolgeleri/organize-sanayi-bolgeleri/" },
-      { label: "Bursa Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü – Mustafakemalpaşa plan raporu", url: "https://webdosya.csb.gov.tr/db/bursa/duyurular/uip-rapor-20240509091721.pdf" }
     ],
     related: ["betonarme-fabrika-statik-projesi", "betonarme-depo-lojistik-yapi-statik-projesi", "betonarme-tarimsal-yapi-statik-projesi", "betonarme-temel-sistemleri"]
   },
