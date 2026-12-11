@@ -106,7 +106,7 @@ export const services: ServicePage[] = [
         ]
       }
     ],
-    related: ["betonarme-guclendirme-projesi-hizmeti", "betonarme-analiz-modeli", "mevcut-betonarme-bina-performans-analizi"],
+    related: ["betonarme-guclendirme-projesi-hizmeti", "betonarme-statik-proje-hizmeti"],
     relatedGuides: ["mevcut-betonarme-bina-performans-analizi", "betonarme-analiz-modeli", "betonarme-yonetmelikler"]
   },
   {
@@ -137,7 +137,7 @@ export const services: ServicePage[] = [
         ]
       }
     ],
-    related: ["mevcut-betonarme-bina-performans-analizi-hizmeti", "betonarme-statik-proje-hizmeti", "betonarme-perde-tasarimi"],
+    related: ["mevcut-betonarme-bina-performans-analizi-hizmeti", "betonarme-statik-proje-hizmeti", "tasiyici-sistem-tasarimi"],
     relatedGuides: ["betonarme-guclendirme-yontemleri", "mevcut-betonarme-bina-performans-analizi", "betonarme-perde-tasarimi"]
   },
   {
@@ -168,7 +168,7 @@ export const services: ServicePage[] = [
         ]
       }
     ],
-    related: ["betonarme-fabrika-statik-projesi", "betonarme-atolye-statik-projesi", "betonarme-depo-lojistik-yapi-statik-projesi", "betonarme-temel-projesi-hizmeti"],
+    related: ["betonarme-statik-proje-hizmeti", "betonarme-temel-projesi-hizmeti", "statik-proje-revizyonu-ve-teknik-kontrol"],
     relatedGuides: ["betonarme-fabrika-statik-projesi", "betonarme-atolye-statik-projesi", "betonarme-depo-lojistik-yapi-statik-projesi"]
   },
   {
@@ -199,7 +199,7 @@ export const services: ServicePage[] = [
         ]
       }
     ],
-    related: ["betonarme-statik-proje-hizmeti", "betonarme-temel-sistemleri", "endustriyel-betonarme-yapi-projesi", "tasiyici-sistem-tasarimi"],
+    related: ["betonarme-statik-proje-hizmeti", "endustriyel-betonarme-yapi-projesi", "tasiyici-sistem-tasarimi"],
     relatedGuides: ["betonarme-temel-sistemleri", "betonarme-tasiyici-sistemler"]
   },
   {
