@@ -566,7 +566,7 @@ export const buildingTypeArticles: Article[] = [
     ],
     related: ["betonarme-statik-proje-sureci", "betonarme-tasiyici-sistemler", "betonarme-deprem-tasarimi", "betonarme-temel-sistemleri"]
   },
-,
+
 
   {
     slug: "bursa-nilufer-betonarme-statik-proje",
@@ -626,7 +626,7 @@ export const buildingTypeArticles: Article[] = [
     ],
     related: ["betonarme-statik-proje-sureci", "betonarme-konut-statik-projesi", "betonarme-villa-statik-projesi", "betonarme-ticari-yapi-statik-projesi", "betonarme-fabrika-statik-projesi", "mevcut-betonarme-bina-performans-analizi"]
   },
-,
+
 
   {
     slug: "bursa-osmangazi-betonarme-statik-proje",
@@ -882,7 +882,7 @@ export const buildingTypeArticles: Article[] = [
     ],
     related: ["betonarme-fabrika-statik-projesi", "betonarme-depo-lojistik-yapi-statik-projesi", "betonarme-temel-sistemleri", "betonarme-statik-proje-sureci"]
   },
-,
+
 
   {
     slug: "bursa-inegol-betonarme-statik-proje",
@@ -1181,7 +1181,7 @@ export const buildingTypeArticles: Article[] = [
     ],
     related: ["betonarme-konut-statik-projesi", "betonarme-villa-statik-projesi", "betonarme-ticari-yapi-statik-projesi", "mevcut-betonarme-bina-performans-analizi"]
   },
-,
+
 
   {
     slug: "bursa-iznik-betonarme-statik-proje",
