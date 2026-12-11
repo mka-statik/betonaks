@@ -1,5 +1,52 @@
 import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
+import Link from 'next/link';
 import './globals.css';
 import { SITE } from '@/lib/site';
-export const metadata: Metadata = { metadataBase: new URL(SITE.url), title: { default: 'Betonarme Statik Proje | MKA Statik', template: '%s | BETON AKS' }, description: 'Betonarme yapı mühendisliği, statik proje tasarımı, taşıyıcı sistemler, deprem mühendisliği ve uygulama detayları hakkında teknik rehberler.', applicationName: 'BETON AKS', openGraph: { type: 'website', locale: 'tr_TR', siteName: 'BETON AKS', title: 'Betonarme Statik Proje | MKA Statik', description: 'Betonarme yapı mühendisliği için teknik bilgi ve proje rehberleri.' }, robots: { index: true, follow: true } };
-export default function RootLayout({ children }: Readonly&lt;{ children: React.ReactNode }&gt;) { return &lt;html lang="tr"&gt;&lt;body&gt;&lt;header className="site-header"&gt;&lt;a className="brand" href="/"&gt;BETON &lt;span&gt;AKS&lt;/span&gt;&lt;/a&gt;&lt;nav aria-label="Ana menü"&gt;&lt;a href="/rehber"&gt;Teknik Rehberler&lt;/a&gt;&lt;a href="/konular"&gt;Konular&lt;/a&gt;&lt;a href="/hakkimizda"&gt;Hakkımızda&lt;/a&gt;&lt;a href="/iletisim"&gt;İletişim&lt;/a&gt;&lt;/nav&gt;&lt;/header&gt;&lt;main&gt;{children}&lt;/main&gt;&lt;footer className="site-footer"&gt;&lt;p&gt;BETON AKS · Betonarme Yapı Mühendisliği&lt;/p&gt;&lt;p&gt;MKA Statik Proje Ofisi · İnşaat Mühendisi Mert Kaan Arı · Bursa&lt;/p&gt;&lt;p&gt;Teknik içerikler bilgilendirme amaçlıdır; proje özelindeki mühendislik hesabının ve yürürlükteki mevzuatın yerini almaz.&lt;/p&gt;&lt;/footer&gt;&lt;/body&gt;&lt;/html&gt;; }
+
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE.url),
+  title: {
+    default: 'Bursa Betonarme Statik Proje | BETON AKS',
+    template: '%s | BETON AKS',
+  },
+  description: 'Bursa merkezli betonarme statik proje, taşıyıcı sistem tasarımı, performans analizi ve güçlendirme mühendisliği.',
+  applicationName: SITE.name,
+  openGraph: {
+    type: 'website',
+    locale: 'tr_TR',
+    siteName: SITE.name,
+    title: 'Bursa Betonarme Statik Proje | BETON AKS',
+    description: 'Betonarme yapı mühendisliği, statik proje ve taşıyıcı sistem tasarımı.',
+  },
+  robots: { index: true, follow: true },
+};
+
+export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
+  return (
+    <html lang="tr">
+      <body>
+        <header className="site-header">
+          <Link className="brand" href="/" aria-label="BETON AKS ana sayfa">
+            BETON <span>AKS</span>
+          </Link>
+          <nav aria-label="Ana menü">
+            <Link href="/hizmetler">Hizmetler</Link>
+            <Link href="/rehber">Teknik Rehberler</Link>
+            <Link href="/bursa">Bursa ve İlçeler</Link>
+            <Link href="/hakkimizda">Hakkımızda</Link>
+            <Link href="/iletisim">İletişim</Link>
+          </nav>
+          <a className="header-phone" href="tel:+905365930955">0536 593 09 55</a>
+        </header>
+        <main>{children}</main>
+        <footer className="site-footer">
+          <p className="footer-brand">BETON AKS · Betonarme Yapı Mühendisliği</p>
+          <p>MKA Statik Proje Ofisi · İnşaat Mühendisi Mert Kaan Arı · Bursa / Nilüfer</p>
+          <p><a href="tel:+905365930955">0536 593 09 55</a> · <Link href="/hizmetler">Mühendislik hizmetleri</Link> · <Link href="/rehber">Teknik rehberler</Link></p>
+          <p>Teknik içerikler bilgilendirme amaçlıdır; proje özelindeki mühendislik hesabının ve yürürlükteki mevzuatın yerini almaz.</p>
+        </footer>
+      </body>
+    </html>
+  );
+}
