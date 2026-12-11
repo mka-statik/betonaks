@@ -1,38 +1,116 @@
-import { articles } from '@/lib/articles';
-import { buildMetadata } from '@/lib/seo';
+import { notFound } from 'next/navigation';
 
-export const metadata = buildMetadata({
-  title: 'Teknik Rehberler',
-  description: 'Betonarme yapı mühendisliği, taşıyıcı sistem tasarımı, deprem mühendisliği ve uygulama detaylandırması hakkında kapsamlı teknik rehberler.',
-  path: '/rehber'
-});
+import { articles, getArticle } from '@/lib/articles-all';
+import { SITE } from '@/lib/site';
 
-export default function RehberIndex() {
-  const categories = [...new Set(articles.map(a => a.category))];
+import { buildMetadata, articleJsonLd, breadcrumbJsonLd } from '@/lib/seo';
+
+export const dynamicParams = false;
+
+export function generateStaticParams(){
+  return articles.map((article) => ({
+    slug: article.slug,
+  }));
+}
+
+export async function generateMetadata({ params }: {
+  params: Promise&lt;{ slug: string }&gt;
+}) {
+  const { slug } = await params;
+  const article = getArticle(slug);
+
+  if (!article) return {};
+
+  return buildMetadata({
+    title: article.title,
+    description: article.description,
+    path: `/rehber/${article.slug}`,
+    type: 'article',
+    publishedTime: article.datePublished,
+    modifiedTime: article.dateModified,
+  });
+}
+
+export default async function ArticlePage({ params }: {
+  params: Promise&lt;{ slug: string }&gt;
+}) {
+  const { slug } = await params;
+  const article = getArticle(slug);
+
+  if (!article) notFound();
+
+  const related = article.related
+    .map(getArticle)
+    .filter((item): item is NonNullable&lt;typeof item&gt; => Boolean(item));
+
+  const jsonLd = articleJsonLd({
+    title: article.title,
+    description: article.description,
+    path: `/rehber/${article.slug}`,
+    datePublished: article.datePublished,
+    dateModified: article.dateModified,
+  });
+
+  const crumbs = breadcrumbJsonLd([
+    { name: 'Ana Sayfa', path: '/' },
+    { name: 'Teknik Rehberler', path: '/rehber' },
+    { name: article.title, path: `/rehber/${article.slug}` },
+  ]);
 
   return (
-    &lt;div className="rehber-index"&gt;
-      &lt;p className="eyebrow"&gt;MKA STATİK · BETON AKS&lt;/p&gt;
-      &lt;h1&gt;Teknik Rehberler&lt;/h1&gt;
-      &lt;p className="lead"&gt;
-        Betonarme yapı mühendisliğinden deprem tasarimine, taşıyıcı sistem seçiminden uygulama detaylandırmasına kadar kapsamlı teknik rehberler. Her içerik genel mühendislik bilgilendirmesi niteliğindedir; proje kararları güncel mevzuat ve yetkin mühendislik değerlendirmesiyle verilmelidir.
+    &lt;article className="article"&gt;
+      &lt;script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd),
+        }}
+      /&gt;
+      &lt;script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(crumbs),
+        }}
+      /&gt;
+      &lt;p className="eyebrow"&gt;{article.category} · BETON AKS&lt;/p&gt;
+      &lt;h1&gt;{article.title}&lt;/h1&gt;
+      &lt;p className="lead"&gt;{article.intro}&lt;/p&gt;
+      &lt;p className="notice"&gt;
+        Bu içerik genel mühendislik bilgilendirmesidir. Proje kararları;
+        yapıya ait veriler, güncel mevzuat ve yetkin mühendislik
+        değerlendirmesiyle verilmelidir.
       &lt;/p&gt;
-      {categories.map(category =&gt; {
-        const categoryArticles = articles.filter(a =&gt; a.category === category);
-        return (
-          &lt;section key={category}&gt;
-            &lt;h2&gt;{category}&lt;/h2&gt;
-            &lt;ul&gt;
-              {categoryArticles.map(article =&gt; (
-                &lt;li key={article.slug}&gt;
-                  &lt;a href={`/rehber/${article.slug}`}&gt;{article.title}&lt;/a&gt;
-                  &lt;p&gt;{article.description}&lt;/p&gt;
-                &lt;/li&gt;
-              ))}
-            &lt;/ul&gt;
-          &lt;/section&gt;
-        );
-      })}
-    &lt;/div&gt;
+      {article.sections.map((section, index) =&gt; (
+        &lt;section key={section.heading}&gt;
+          &lt;h2&gt;{section.heading}&lt;/h2&gt;
+          {section.paragraphs.map((paragraph) =&gt; (
+            &lt;p key={paragraph}&gt;{paragraph}&lt;/p&gt;
+          ))}
+        &lt;/section&gt;
+      ))}
+      &lt;section&gt;
+        &lt;h2&gt;MKA Statik ile betonarme proje çalışmaları&lt;/h2&gt;
+        &lt;p&gt;
+          MKA Statik Proje Ofisi, Bursa merkezli olarak betonarme yapıların statik
+          proje, taşıyıcı sistem tasarımı ve mevcut yapı değerlendirme
+          süreçlerinde mühendislik hizmetleri sunar. Her yapının mimari,
+          geoteknik ve kullanım koşulları kendi özelinde ele alınmalıdır.
+        &lt;/p&gt;
+        &lt;p&gt;
+          &lt;a href="/iletisim"&gt;Proje ve mühendislik hizmetleri hakkında iletişime geçin.&lt;/a&gt;
+        &lt;/p&gt;
+      &lt;/section&gt;
+      {related.length &gt; 0 &amp;&amp; (
+        &lt;aside className="related"&gt;
+          &lt;h2&gt;İlgili teknik rehberler&lt;/h2&gt;
+          &lt;ul&gt;
+            {related.map((item) =&gt; (
+              &lt;li key={item.slug}&gt;
+                &lt;a href={`/rehber/${item.slug}`}&gt;{item.title}&lt;/a&gt;
+              &lt;/li&gt;
+            ))}
+          &lt;/ul&gt;
+        &lt;/aside&gt;
+      )}
+    &lt;/article&gt;
   );
 }
