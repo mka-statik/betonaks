@@ -1182,5 +1182,262 @@ export const buildingTypeArticles: Article[] = [
     ],
     related: ["betonarme-konut-statik-projesi", "betonarme-villa-statik-projesi", "betonarme-ticari-yapi-statik-projesi", "mevcut-betonarme-bina-performans-analizi"]
   },
+,
+
+  {
+    slug: "bursa-iznik-betonarme-statik-proje",
+    title: "İznik Betonarme Statik Proje: Tarımsal İşleme, Depolama ve Turizm Yapıları",
+    description: "İznik'te betonarme statik proje; zeytin ve gıda işleme tesisleri, tarımsal depolar, turizm yapıları, konut ve mevcut bina değerlendirmesi.",
+    category: "Bursa ve İlçelerinde Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "İznik'te tarımsal üretim, zeytincilik, gıda işleme ve turizm faaliyetleri yapı ihtiyaçlarını şekillendirir. İznik Kaymakamlığı kaynaklarında zeytinin ilçe ekonomisindeki yeri ve zeytinyağı işleme tesisleri belirtilirken, tarımsal ürün çeşitliliği ve göl çevresindeki turizm potansiyeli de öne çıkar. Bu yapı profili; işleme tesisi, depo, soğuk muhafaza, ticari yapı, konaklama ve konut projelerinde farklı statik tasarım girdileri gerektirir.",
+    sections: [
+      {
+        heading: "Zeytin ve tarımsal ürün işleme tesisleri",
+        paragraphs: [
+          "Zeytin ve zeytinyağı üretimine hizmet eden tesislerde ürün kabul, yıkama, işleme, depolama ve sevkiyat bölümleri farklı ekipman ve kullanım yükleri oluşturur. Pres ve işleme makinelerinin ağırlıkları, tanklar, boru hatları, platformlar ve bakım alanları proje girdisi olarak belirlenmelidir. Tank ve depolama ekipmanlarının dolu-boş durumları ile mesnet reaksiyonları tasarımda dikkate alınmalıdır.",
+          "Yıkama ve sıvı kullanılan bölümlerde döşeme eğimleri, drenaj kanalları, derzler ve su yalıtımı taşıyıcı sistemle birlikte çözülmelidir. Betonarme elemanların dayanıklılık koşulları gerçek nem, su ve kimyasal maruziyet bilgilerine göre belirlenmeli; tesisin işletme ve temizlik düzeni proje aşamasında netleştirilmelidir."
+        ]
+      },
+      {
+        heading: "Tarımsal depo ve lojistik yapılar",
+        paragraphs: [
+          "Tarımsal ürün depolarında ürün istifleri, raf sistemleri, forklift trafiği ve yükleme alanları zemin döşemesi tasarımını etkiler. Raf ayak reaksiyonları ve tekerlek yükleri yerel gerilme oluşturabileceğinden yalnızca genel yayılı yük kabulüyle yetinilmemelidir. Döşeme, alt temel tabakaları, derzler ve yükleme rampaları birlikte değerlendirilmelidir.",
+          "Soğuk depo veya kontrollü muhafaza alanlarında panel sistemleri, kapı açıklıkları, soğutma ekipmanları ve tesisat geçişleri mimari ve mekanik projelerle koordine edilmelidir. Depolama kapasitesinin artırılması veya raf düzeninin değiştirilmesi mevcut döşeme kapasitesini etkileyebileceğinden kullanım sınırları açıkça belirtilmelidir."
+        ]
+      },
+      {
+        heading: "Turizm, konaklama ve konut yapılarında tasarım",
+        paragraphs: [
+          "Turizm amaçlı konaklama, restoran, sosyal tesis ve ticari yapılarda ortak kullanım alanları, teraslar, balkonlar ve geniş cephe açıklıkları taşıyıcı sistem kararlarını etkileyebilir. Açıklıklar, kat yükseklikleri, hareketli yükler ve tesisat düzeni birlikte incelenmeli; sehim ve titreşim koşulları kullanım amacına göre kontrol edilmelidir.",
+          "Konut ve villa projelerinde parselin topoğrafyası, mimari plan, bodrum ihtiyacı ve çevre yapı koşulları taşıyıcı sistem ve temel tasarımını belirler. İznik geneli için tek bir zemin veya temel çözümü varsayılamaz; geoteknik etüt raporu ve parselin resmi plan verileri proje özelinde doğrulanmalıdır."
+        ]
+      },
+      {
+        heading: "Mevcut yapılar, tarihi çevre ve güçlendirme",
+        paragraphs: [
+          "Mevcut yapılarda tadilat, kullanım değişikliği veya güçlendirme ihtiyacı varsa öncelikle yapının fiili durumu belirlenmelidir. Mevcut proje, rölöve, malzeme özellikleri, donatı bilgileri, hasar gözlemleri ve geçmiş müdahaleler birlikte değerlendirilmelidir. Eski yapıların mimari ve çevresel kısıtları, uygulanabilecek müdahale seçeneklerini etkileyebilir.",
+          "Performans analizi sonucunda güçlendirme gerekiyorsa mantolama, perde ilavesi, çelik veya FRP çözümleri yapı bütününde değerlendirilmelidir. Tarihi veya koruma statüsü bulunan yapılarda ilgili kurum kararları ve koruma koşulları ayrıca doğrulanmalı; taşıyıcı sisteme müdahale ilgili uzmanlık ve izin süreçleriyle yürütülmelidir."
+        ]
+      },
+      {
+        heading: "İznik'te statik proje için gerekli teknik veriler",
+        paragraphs: [
+          "Yeni yapılarda mimari proje, geoteknik etüt raporu, kullanım amacı, kat ve kesit bilgileri, ekipman ve depolama yükleri ile parselin resmi plan belgeleri gerekir. Tarımsal işleme tesislerinde makine listeleri, tank hacimleri, ürün akışı ve yıkama koşulları; turizm yapılarında ortak alan ve teras kullanımları ayrıca tanımlanmalıdır.",
+          "MKA Statik Proje Ofisi, İznik ve Bursa genelinde betonarme statik proje, taşıyıcı sistem tasarımı ve mevcut yapı performans değerlendirmesi kapsamında proje özelinde mühendislik çalışmaları yürütür."
+        ]
+      }
+    ],
+    sources: [
+      { label: "İznik Kaymakamlığı – Zeytincilik ve zeytinyağı üretimi", url: "https://www.iznik.gov.tr/zeytincilik" },
+      { label: "İznik Kaymakamlığı – Coğrafi yapı ve tarımsal faaliyetler", url: "https://www.iznik.gov.tr/iznik-cografi-yapi" }
+    ],
+    related: ["betonarme-tarimsal-yapi-statik-projesi", "betonarme-depo-lojistik-yapi-statik-projesi", "betonarme-ticari-yapi-statik-projesi", "mevcut-betonarme-bina-performans-analizi"]
+  },
+  {
+    slug: "bursa-orhaneli-betonarme-statik-proje",
+    title: "Orhaneli Betonarme Statik Proje: Madencilik, Enerji ve Tarımsal Tesisler",
+    description: "Orhaneli'de betonarme statik proje; maden ve işleme tesisleri, enerji yapıları, tarımsal işletmeler, depolar ve mevcut yapı değerlendirmesi.",
+    category: "Bursa ve İlçelerinde Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Orhaneli ilçesinin ekonomik faaliyetleri tarım ve hayvancılığın yanında madencilik ve buna bağlı işleme tesislerini de kapsar. Orhaneli Kaymakamlığı kaynaklarında linyit, krom, olivin, mermer ve granit faaliyetleri belirtilir. Bu çeşitlilik, betonarme statik proje çalışmalarında maden işleme yapıları, ekipman temelleri, depo ve atölyeler ile tarımsal işletme yapılarının ayrı kullanım koşullarına göre tasarlanmasını gerektirir.",
+    sections: [
+      {
+        heading: "Madencilik ve işleme tesislerinde taşıyıcı sistem",
+        paragraphs: [
+          "Maden ve mineral işleme tesislerinde kırma-eleme ekipmanları, konveyör hatları, bunkerler, silolar, bakım platformları ve ağır makine temelleri bulunabilir. Bu ekipmanların ağırlıkları, mesnet reaksiyonları, dinamik etkileri ve bakım gereksinimleri üretici verileri üzerinden tanımlanmalıdır. Yüklerin döşeme, kiriş, kolon ve temel sistemine aktarımı ayrı ayrı incelenmelidir.",
+          "Konveyör ayakları, bunker mesnetleri ve ekipman platformları ana yapıya ek kuvvet aktarabilir. Bu elemanların bağlantıları, titreşim ve tekrarlı yük etkileri ile birlikte değerlendirilmelidir. Üretim hattında ileride yapılabilecek değişiklikler tasarım senaryosunda belirtilmeli; kapasite sınırları açıkça tarif edilmelidir."
+        ]
+      },
+      {
+        heading: "Enerji ve yardımcı tesis yapıları",
+        paragraphs: [
+          "Enerji üretimi veya maden işletmesine hizmet eden yardımcı yapılarda jeneratör, pompa, trafo, kompresör ve su depoları gibi ekipmanlar yoğun yükler oluşturabilir. Ekipman kaideleri, ankrajlar, titreşim ve bakım alanları statik proje girdisi olarak alınmalıdır. Gerektiğinde makine temeli ile ana bina temelinin birlikte veya ayrı çözülmesi zemin ve işletme koşullarına göre değerlendirilmelidir.",
+          "Kablo kanalları, boru geçişleri, teknik galeriler ve ekipman rezervasyonları mimari ve mekanik projelerle koordine edilmelidir. Taşıyıcı elemanlarda sonradan delik açılması veya kesit değiştirilmesi gerekmeyecek şekilde uygulama detayları önceden hazırlanmalıdır."
+        ]
+      },
+      {
+        heading: "Tarımsal işletme ve kırsal yapı ihtiyaçları",
+        paragraphs: [
+          "Orhaneli'nde tarım ve hayvancılık faaliyetlerine hizmet eden ahır, yem deposu, ürün depolama ve küçük işleme yapıları için de betonarme tasarım gerekebilir. Hayvan barınaklarında bölme düzeni, yem depolama, yıkama ve drenaj koşulları; tarımsal depolarda ise ürün istifleri, ekipman ve araç yükleri dikkate alınmalıdır.",
+          "İlçe kaynaklarında dağlık ve dalgalı arazi yapısı ile orman ve tarım alanları belirtilir. Bu nedenle parsel topoğrafyası, kazı miktarı, kademeli temel ve istinat ihtiyacı proje özelinde incelenmelidir. İlçe genelindeki arazi bilgisi belirli bir parselin zemin sınıfı veya temel çözümünü belirlemez."
+        ]
+      },
+      {
+        heading: "Temel, zemin ve deprem tasarımı",
+        paragraphs: [
+          "Madencilik ve enerji tesislerinde ekipmanlardan gelen yoğun reaksiyonlar, titreşim ve yerel yükler temel tasarımını etkiler. Geoteknik etüt raporu, zemin tabakaları, yeraltı suyu, taşıma gücü ve oturma koşullarını ortaya koymalıdır. Temel sistemi, üst yapı ve ekipman yükleriyle birlikte değerlendirilmelidir.",
+          "Taşıyıcı sistemin deprem davranışında kütle ve rijitlik dağılımı, burulma, yatay deplasmanlar ve ikinci mertebe etkileri kontrol edilmelidir. Ağır ekipmanların ana yapıya bağlantısı ve deprem sırasında oluşturacağı kuvvetler tasarım kabullerinde tanımlanmalıdır."
+        ]
+      },
+      {
+        heading: "Orhaneli'de proje hazırlığı",
+        paragraphs: [
+          "Mimari proje, geoteknik rapor, üretim prosesi, makine listesi, ekipman reaksiyonları, platform ve konveyör düzeni, yapı kullanım amacı ve parselin resmi plan belgeleri proje başlangıcında temin edilmelidir. Mevcut yapılarda eski projeler, saha ölçümleri, malzeme ve donatı bilgileri ile hasar kayıtları incelenmelidir.",
+          "MKA Statik Proje Ofisi, Orhaneli ve Bursa genelinde betonarme statik proje, endüstriyel yapı tasarımı ve mevcut yapı değerlendirmesi kapsamında proje özelinde mühendislik çalışmaları yürütür."
+        ]
+      }
+    ],
+    sources: [
+      { label: "Orhaneli Kaymakamlığı – Ekonomi, madencilik ve işleme tesisleri", url: "https://www.orhaneli.gov.tr/ekonomi" },
+      { label: "Orhaneli Kaymakamlığı – Tarım ve coğrafi yapı", url: "https://www.orhaneli.gov.tr/tarim" }
+    ],
+    related: ["betonarme-fabrika-statik-projesi", "betonarme-atolye-statik-projesi", "betonarme-temel-sistemleri", "betonarme-analiz-modeli"]
+  },
+  {
+    slug: "bursa-keles-betonarme-statik-proje",
+    title: "Keles Betonarme Statik Proje: Kırsal Yapılar, Hayvancılık ve Depolama",
+    description: "Keles'te betonarme statik proje; hayvancılık yapıları, tarımsal depolar, kırsal konutlar, orman ürünleri tesisleri ve eğimli parsellerde temel tasarımı.",
+    category: "Bursa ve İlçelerinde Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Keles'in ekonomik yapısında tarım, hayvancılık ve orman ürünleri önemli yer tutar. Keles Kaymakamlığı ilçenin dağlık ve engebeli arazi yapısına, tahıl ve baklagil üretimine, küçükbaş ve büyükbaş hayvancılığa ve orman ürünleri faaliyetlerine dikkat çeker. Bu koşullar, betonarme statik proje çalışmalarında kırsal konut, ahır, yem deposu, tarımsal yapı ve eğimli parsellerdeki temel çözümlerinin proje özelinde değerlendirilmesini gerektirir.",
+    sections: [
+      {
+        heading: "Kırsal konut ve küçük ölçekli yapı tasarımı",
+        paragraphs: [
+          "Kırsal konutlarda mimari plan, kat adedi, çatı düzeni, bodrum ihtiyacı ve parsel topoğrafyası taşıyıcı sistem kararlarını belirler. Eğimli arazilerde farklı temel kotları, kademeli temel, istinat etkileri ve komşu yapı koşulları incelenmelidir. Kolon ve perdelerin sürekliliği, döşeme açıklıkları ve deprem davranışı üç boyutlu taşıyıcı sistem içinde değerlendirilmelidir.",
+          "Kırsal yapılarda zaman içinde sundurma, depo, garaj veya ek hacim yapılması söz konusu olabilir. Bu eklerin ana yapıya bağlantısı ve oluşturacağı yükler proje aşamasında değerlendirilmelidir. Taşıyıcı elemanlara sonradan müdahale edilmesi veya temele kontrolsüz ilave yapılması mühendislik incelemesi olmadan uygulanmamalıdır."
+        ]
+      },
+      {
+        heading: "Hayvancılık ve tarımsal depolama yapıları",
+        paragraphs: [
+          "Ahır, ağıl, yem deposu ve tarımsal ürün depolarında hayvan bölmeleri, yem istifleri, su depoları, ekipman ve servis araçları farklı yükler oluşturur. Döşeme, çevre duvarı, drenaj ve temizlik koşulları kullanım amacına göre tasarlanmalıdır. Hayvan barınaklarında yıkama ve nem koşulları betonarme dayanıklılık detaylarıyla birlikte ele alınmalıdır.",
+          "Yem ve ürün depolarında raf veya istif yükleri, forklift veya tarım makinelerinin tekerlek yükleri ve yükleme alanları döşeme tasarımında dikkate alınmalıdır. Zemin altı tabakaları ve oturma koşulları geoteknik raporla uyumlu değerlendirilmelidir."
+        ]
+      },
+      {
+        heading: "Orman ürünleri ve küçük üretim tesisleri",
+        paragraphs: [
+          "Orman ürünleri işleme veya depolama faaliyetlerine hizmet eden yapılarda tomruk ve malzeme stokları, kesim ekipmanları, taşıma araçları ve bakım platformları statik proje girdileridir. Depolama alanlarında istif yüksekliği ve yüklerin döşeme üzerindeki dağılımı belirlenmelidir. Makine mesnet reaksiyonları ve dinamik etkiler üretici verileriyle değerlendirilmelidir.",
+          "Geniş açıklık ve araç girişleri kolon yerleşimini etkileyebilir. Taşıyıcı sistem seçimi açıklık, iç yükseklik, deprem davranışı, imalat koşulları ve temel verileriyle birlikte yapılmalıdır. Tesisat geçişleri ve makine kaideleri uygulama paftalarında açıkça gösterilmelidir."
+        ]
+      },
+      {
+        heading: "Eğimli arazi, temel ve istinat tasarımı",
+        paragraphs: [
+          "Keles'te arazi eğiminin parsel bazında önemli olabileceği resmi ilçe kaynaklarında belirtilir. Eğimli arazide temel kademeleri, bodrum çevre duvarları, istinat yapıları, kazı güvenliği ve komşu parsellerin korunması birlikte değerlendirilmelidir. Zemin itkisi ve su etkileri geoteknik rapor verileri üzerinden hesaplanmalıdır.",
+          "Temel tipi yalnızca ilçe genelindeki topoğrafyaya göre seçilemez. Zemin tabakaları, yeraltı suyu, taşıma gücü, oturma ve üst yapı yükleri parsel özelinde incelenmelidir. Kademeli temellerde farklı oturma ve temel seviyeleri arasındaki etkileşim de kontrol edilmelidir."
+        ]
+      },
+      {
+        heading: "Keles'te statik proje için gerekli teknik belgeler",
+        paragraphs: [
+          "Mimari proje, geoteknik etüt raporu, parsel kotları, yapı kullanım amacı, kat ve kesit bilgileri, tarımsal ekipman ve depolama yükleri tasarım girdileri arasındadır. Mevcut yapılarda eski statik proje, rölöve, malzeme ve donatı bilgileri ile hasar durumu incelenmelidir.",
+          "İlçe genelindeki dağlık arazi ve kırsal kullanım profili belirli bir parselin zemin sınıfını veya imar koşullarını tanımlamaz. Resmi plan belgeleri ve zemin verileri doğrulanarak proje özelinde statik tasarım yapılmalıdır."
+        ]
+      }
+    ],
+    sources: [
+      { label: "Keles Kaymakamlığı – İlçenin ekonomik durumu ve arazi özellikleri", url: "https://www.keles.gov.tr/ilcemizin-tarihi" },
+      { label: "Bursa Orman Bölge Müdürlüğü – Keles Orman İşletme Müdürlüğü", url: "https://www.ogm.gov.tr/bursaobm/kurulusumuz/keles-orman-isletme-mudurlugu" }
+    ],
+    related: ["betonarme-tarimsal-yapi-statik-projesi", "betonarme-temel-sistemleri", "betonarme-konut-statik-projesi", "betonarme-statik-proje-sureci"]
+  },
+  {
+    slug: "bursa-harmancik-betonarme-statik-proje",
+    title: "Harmancık Betonarme Statik Proje: Madencilik, Tarım ve Kırsal Yapılar",
+    description: "Harmancık'ta betonarme statik proje; madencilik ve işleme yapıları, tarımsal depolar, hayvancılık tesisleri, kırsal konut ve temel tasarımı.",
+    category: "Bursa ve İlçelerinde Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Harmancık'ın ekonomik faaliyetleri madencilik, tarım ve hayvancılık üzerine kuruludur. Harmancık Kaymakamlığı kaynaklarında arpa, buğday, nohut, mısır, çilek ve farklı tarımsal ürünlerin yanında geniş orman ve fundalık alanlardan söz edilir. Bu yerel faaliyetler; maden ve işleme tesisleri, tarımsal depolar, ahır ve ağıl yapıları ile kırsal konutlarda farklı statik proje ihtiyaçları oluşturur.",
+    sections: [
+      {
+        heading: "Madencilik ve yardımcı tesis yapıları",
+        paragraphs: [
+          "Madencilik faaliyetlerine hizmet eden yapı ve tesislerde ekipman kaideleri, kırma-eleme sistemleri, konveyör mesnetleri, bunkerler, bakım platformları ve depolama alanları taşıyıcı sistem tasarımını etkileyebilir. Makine ağırlıkları, mesnet reaksiyonları, dinamik etkiler ve bakım gereksinimleri üretici verileriyle belirlenmelidir.",
+          "Ağır ekipmanların temel ve döşemeye aktardığı kuvvetler yerel gerilme ve oturma kontrolleriyle birlikte incelenmelidir. Titreşim oluşturabilecek makinelerde makine temeli ile ana yapı arasındaki etkileşim, zemin koşulları ve çalışma frekansları dikkate alınarak değerlendirilmelidir."
+        ]
+      },
+      {
+        heading: "Tarım ve hayvancılık yapılarında tasarım",
+        paragraphs: [
+          "Ahır, ağıl, yem deposu, ürün deposu ve küçük işleme tesislerinde kullanım düzeni, hayvan bölmeleri, yem ve ürün istifleri, su depoları ve servis araçları yük girdilerini oluşturur. Döşeme, çevre duvarları, drenaj ve yıkama koşulları yapının kullanımına göre tasarlanmalıdır.",
+          "Tarım ürünlerinin depolanması veya işlenmesi sırasında nem, su, temizlik ve havalandırma gereksinimleri betonarme elemanların dayanıklılık detaylarını etkileyebilir. Drenaj kanalları, derzler, su yalıtımı ve ekipman kaideleri mimari ve mekanik projelerle koordine edilmelidir."
+        ]
+      },
+      {
+        heading: "Kırsal konut ve eğimli parseller",
+        paragraphs: [
+          "Kırsal konut ve yardımcı yapılarda parsel kotları, arazi eğimi, bodrum ihtiyacı ve komşu yapı koşulları taşıyıcı sistem ve temel kararlarını etkiler. Kademeli temel, istinat duvarı ve kazı güvenliği ihtiyaçları geoteknik veriler üzerinden değerlendirilmelidir. Kolon ve perde sürekliliği ile deprem davranışı taşıyıcı sistemin bütünü içinde kontrol edilmelidir.",
+          "İlçe genelinde dağlık veya ormanlık alanların bulunması, belirli bir parselin zemin özelliklerini göstermez. Geoteknik etüt raporu, parsel kotları ve resmi plan belgeleri temin edilmeden temel tipi veya yapılaşma koşulları hakkında varsayım yapılmamalıdır."
+        ]
+      },
+      {
+        heading: "Deprem, temel ve uygulama kontrolleri",
+        paragraphs: [
+          "Yapı türü ne olursa olsun taşıyıcı sistemin düşey ve yatay yükleri temele kesintisiz aktarabilmesi gerekir. Kütle ve rijitlik dağılımı, burulma, deplasmanlar, ikinci mertebe etkileri ve eleman kapasiteleri ilgili mevzuat kapsamında kontrol edilmelidir. Ağır ekipman ve platformlar ana yapıya aktardıkları etkilerle birlikte analiz edilmelidir.",
+          "Uygulama paftalarında temel, kolon, kiriş, döşeme, istinat ve ekipman bağlantı detayları açıkça gösterilmelidir. Saha koşulları geoteknik rapordan farklı çıkarsa tasarım ekibi bilgilendirilmeli ve gerekli mühendislik değerlendirmesi yapılmalıdır."
+        ]
+      },
+      {
+        heading: "Harmancık'ta proje için gerekli teknik veriler",
+        paragraphs: [
+          "Mimari proje, geoteknik rapor, parsel kotları, yapı kullanım amacı, tarımsal veya endüstriyel ekipman listesi, depolama düzeni ve varsa makine reaksiyonları proje girdileri arasındadır. Mevcut yapılarda rölöve, eski proje, malzeme ve donatı bilgileri ile hasar durumu incelenmelidir.",
+          "MKA Statik Proje Ofisi, Harmancık ve Bursa genelinde betonarme statik proje, kırsal ve endüstriyel yapı tasarımı ile mevcut yapı değerlendirmesi kapsamında proje özelinde mühendislik çalışmaları yürütür."
+        ]
+      }
+    ],
+    sources: [
+      { label: "Harmancık Kaymakamlığı – Tarım ve ekonomi", url: "https://harmancik.gov.tr/tarim-ekonomi" },
+      { label: "Bursa İl Tarım ve Orman Müdürlüğü – İlçe müdürlükleri", url: "https://bursa.tarimorman.gov.tr/Sayfalar/Detay.aspx?TermId=5b9d2d0c-d808-4878-b5dd-c1e31d874677&TermSetId=fd637a8b-77fd-4102-823a-4a88a7156368&TermStoreId=368e785b-af33-487d-a98c-d11d5495130b&UrlSuffix=43%2FIlce-Mudurleri" }
+    ],
+    related: ["betonarme-tarimsal-yapi-statik-projesi", "betonarme-atolye-statik-projesi", "betonarme-temel-sistemleri", "betonarme-konut-statik-projesi"]
+  },
+  {
+    slug: "bursa-buyukorhan-betonarme-statik-proje",
+    title: "Büyükorhan Betonarme Statik Proje: Tarımsal İşletme ve Kırsal Yapılar",
+    description: "Büyükorhan'da betonarme statik proje; tarımsal depolar, hayvancılık yapıları, kırsal konutlar, küçük üretim tesisleri ve temel tasarımı.",
+    category: "Bursa ve İlçelerinde Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Büyükorhan'da tarım ve hayvancılık temel ekonomik faaliyetler arasında yer alır; orman ürünleri ve yerel ölçekteki üretim faaliyetleri de kırsal yapı ihtiyaçlarını etkiler. Büyükorhan Kaymakamlığı kaynaklarında buğday, arpa, patates ve çilek üretimi ile hayvancılık ve orman kaynaklarına dayalı faaliyetler belirtilir. Betonarme statik proje çalışmaları; kırsal konut, ahır, yem deposu, ürün depolama ve küçük üretim yapılarının kullanım koşullarına göre ele alınmalıdır.",
+    sections: [
+      {
+        heading: "Tarımsal depolar ve ürün işleme alanları",
+        paragraphs: [
+          "Tarımsal depolarda ürün istifleri, raf düzeni, yükleme ve boşaltma ekipmanları ile servis araçları döşeme yüklerini belirler. Depolama yüksekliği ve ürün yoğunluğu proje girdisi olarak tanımlanmalı; yerel tekerlek yükleri ve raf ayak reaksiyonları ayrıca incelenmelidir. Döşeme kalınlığı, donatı düzeni, derzler ve zemin altı tabakaları birlikte değerlendirilmelidir.",
+          "Ürün ayıklama, paketleme veya küçük ölçekli işleme alanlarında makine ve ekipman yükleri, tesisat boşlukları ve drenaj gereksinimleri dikkate alınmalıdır. Nemli veya yıkanan bölümlerde su yalıtımı, derz ve beton dayanıklılığı detayları kullanım koşullarına göre belirlenmelidir."
+        ]
+      },
+      {
+        heading: "Ahır, ağıl ve hayvancılık tesisleri",
+        paragraphs: [
+          "Hayvancılık yapılarında hayvan bölmeleri, yem depolama, su tesisatı, yıkama ve gübre yönetimi alanları farklı döşeme ve çevre duvarı koşulları oluşturur. Yapının kullanım şekli, hayvan kapasitesi, ekipman ve servis araçları proje girdileri arasında yer almalıdır. Döşeme eğimleri ve drenaj, kullanım ve temizlik gereksinimlerine uygun tasarlanmalıdır.",
+          "Yem depoları ve su tankları gibi yardımcı yapıların yükleri ana yapıdan bağımsız veya birlikte çözülebilir. Tank ve depo temelleri, dolu-boş durumlar, zemin koşulları ve olası oturma etkileri üzerinden değerlendirilmelidir."
+        ]
+      },
+      {
+        heading: "Kırsal konut ve yardımcı yapıların taşıyıcı sistemi",
+        paragraphs: [
+          "Kırsal konut, garaj, sundurma ve depo gibi yapılarda mimari plan, kat adedi, çatı düzeni ve parsel kotları taşıyıcı sistem kararlarını belirler. Ek yapıların mevcut binaya bağlanması veya farklı temel seviyelerinde yapılması halinde yük aktarımı ve farklı oturma koşulları incelenmelidir.",
+          "Zaman içinde yapılan ilaveler, kapatılan balkonlar veya yeni depo hacimleri mevcut taşıyıcı sisteme ek yük getirebilir. Bu tür değişiklikler mühendislik değerlendirmesi yapılmadan uygulanmamalı; mevcut yapı gerekirse rölöve ve performans incelemesine tabi tutulmalıdır."
+        ]
+      },
+      {
+        heading: "Temel ve zemin koşullarının proje özelinde incelenmesi",
+        paragraphs: [
+          "Kırsal yapıların bulunduğu parsellerde zemin tabakaları, eğim, yeraltı suyu, taşıma gücü ve oturma koşulları birbirinden farklı olabilir. Temel tipi, üst yapı yükleri ve geoteknik etüt raporu birlikte değerlendirilerek belirlenmelidir. Kademeli temel veya istinat ihtiyacı oluşuyorsa kazı ve komşu yapı koşulları da tasarıma dahil edilmelidir.",
+          "İlçe genelindeki tarımsal ve ormanlık alan bilgileri belirli bir parselin zemin sınıfını veya yapılaşma hakkını göstermez. Resmi plan belgeleri ve parsel bazındaki geoteknik veriler doğrulanmadan temel çözümü veya izin koşulu hakkında kesin karar verilmemelidir."
+        ]
+      },
+      {
+        heading: "Büyükorhan'da statik proje için gerekli belgeler",
+        paragraphs: [
+          "Mimari proje, geoteknik rapor, parsel kotları, yapı kullanım amacı, tarımsal ekipman ve depolama yükleri tasarım öncesinde temin edilmelidir. Mevcut yapılarda eski proje, saha rölövesi, malzeme ve donatı bilgileri ile hasar ve tadilat kayıtları incelenmelidir.",
+          "MKA Statik Proje Ofisi, Büyükorhan ve Bursa genelinde betonarme statik proje, kırsal yapı tasarımı ve mevcut bina değerlendirmesi kapsamında proje özelinde mühendislik çalışmaları yürütür."
+        ]
+      }
+    ],
+    sources: [
+      { label: "Büyükorhan Kaymakamlığı – İlçe ekonomisi", url: "https://www.buyukorhan.gov.tr/ekonomik" },
+      { label: "Büyükorhan Kaymakamlığı – İlçe Tarım ve Orman Müdürlüğü", url: "https://www.buyukorhan.gov.tr/buyukorhan-ilce-tarim-ve-orman-mudurlugu" }
+    ],
+    related: ["betonarme-tarimsal-yapi-statik-projesi", "betonarme-konut-statik-projesi", "betonarme-temel-sistemleri", "betonarme-statik-proje-sureci"]
+  },
 
 ];
