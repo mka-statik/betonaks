@@ -3,6 +3,8 @@ import { SITE } from '@/lib/site';
 import { articles } from '@/lib/articles-all';
 import { services } from '@/lib/services';
 
+type SitemapEntry = MetadataRoute.Sitemap[number];
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = [
     { path: '/', priority: 1, changeFrequency: 'weekly' as const },
@@ -13,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/iletisim', priority: 0.6, changeFrequency: 'yearly' as const },
   ];
 
-  return [
+  const entries: SitemapEntry[] = [
     ...staticPages.map((page) => ({
       url: new URL(page.path, SITE.url).toString(),
       lastModified: new Date(),
@@ -33,4 +35,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     })),
   ];
+
+  // Keep each canonical URL exactly once in the generated XML.
+  const unique = new Map<string, SitemapEntry>();
+  for (const entry of entries) {
+    const normalizedUrl = new URL(entry.url).toString();
+    if (!unique.has(normalizedUrl)) unique.set(normalizedUrl, { ...entry, url: normalizedUrl });
+  }
+  return [...unique.values()];
 }

@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   description: 'Bursa Betonarme Statik Projelendirme. MKA Statik Proje Ofisi; betonarme taşıyıcı sistem tasarımı, performans analizi ve güçlendirme mühendisliği.',
   applicationName: SITE.name,
   openGraph: { type: 'website', locale: 'tr_TR', siteName: 'BETON AKS | MKA STATİK PROJE OFİSİ', title: 'BETON AKS | MKA STATİK PROJE OFİSİ', description: 'Bursa Betonarme Statik Projelendirme.' },
+  verification: { google: 'RWE1cKECW7JGwPZLDvdmXThsrQN4OLZ7027y6J_juew' },
   robots: { index: true, follow: true },
 };
 
