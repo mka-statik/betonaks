@@ -1,4 +1,4 @@
-export type Article = { slug:string; title:string; description:string; category:string; datePublished:string; dateModified:string; intro:string; sections:{heading:string; paragraphs:string[]}[]; related:string[] };
+export type Article = { slug:string; title:string; description:string; category:string; datePublished:string; dateModified:string; intro:string; sections:{heading:string; paragraphs:string[]}[]; related:string[]; sources?:{label:string;url:string}[] };
 export const articles: Article[] = [
 {
 slug:'betonarme-yapi-nedir',

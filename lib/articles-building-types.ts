@@ -620,6 +620,10 @@ export const buildingTypeArticles: Article[] = [
         ]
       }
     ],
+    sources: [
+      { label: "Bursa Yatırım Destek Ofisi – Bursa Organize Sanayi Bölgeleri", url: "https://bursainvest.gov.tr/tr/yatirim-bolgeleri/organize-sanayi-bolgeleri/" },
+      { label: "Nilüfer Belediyesi – İlçedeki sanayi bölgelerine ilişkin bilgilendirme", url: "https://www.nilufer.bel.tr/haber/baskan-sadi-ozdemir-sanayicilerle-ortak-akil-toplantisinda-bulustu" }
+    ],
     related: ["betonarme-statik-proje-sureci", "betonarme-konut-statik-projesi", "betonarme-villa-statik-projesi", "betonarme-ticari-yapi-statik-projesi", "betonarme-fabrika-statik-projesi", "mevcut-betonarme-bina-performans-analizi"]
   },
 

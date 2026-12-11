@@ -81,6 +81,18 @@ export default async function ArticlePage({ params }: {
         <p><a href="tel:+905365930955">0536 593 09 55</a></p>
         <p><a href="/iletisim">Proje ve mühendislik hizmetleri hakkında iletişime geçin.</a></p>
       </section>
+      {article.sources && article.sources.length > 0 && (
+        <aside className="related">
+          <h2>Teknik ve yerel kaynaklar</h2>
+          <ul>
+            {article.sources.map((source) => (
+              <li key={source.url}>
+                <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>
+              </li>
+            ))}
+          </ul>
+        </aside>
+      )}
       {related.length > 0 && (
         <aside className="related">
           <h2>İlgili teknik rehberler</h2>
