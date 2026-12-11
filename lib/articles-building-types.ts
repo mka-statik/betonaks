@@ -282,5 +282,289 @@ export const buildingTypeArticles: Article[] = [
       }
     ],
     related: ["betonarme-statik-proje-sureci", "betonarme-temel-sistemleri", "betonarme-dosme-sistemleri", "betonarme-deprem-tasarimi"]
-  }
+  },
+
+  {
+    slug: "betonarme-atolye-statik-projesi",
+    title: "Betonarme Atölye Statik Projesi: Üretim, Bakım ve Servis Alanları",
+    description: "Betonarme atölye projelerinde çalışma alanları, ekipman yükleri, servis çukurları, asma katlar, titreşim ve taşıyıcı sistem kararlarını inceleyin.",
+    category: "Yapı Türüne Göre Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Betonarme atölye statik projesi; bakım, onarım, imalat ve servis faaliyetlerinin yürütüldüğü çalışma alanlarında ekipman ve kullanım yüklerinin taşıyıcı sisteme güvenli aktarılmasını amaçlar. Atölyenin faaliyet türü, makine yerleşimi, araç girişleri, servis kanalları, depolama alanları ve varsa kaldırma ekipmanları tasarım girdilerini belirler. Atölye yapısı, küçük ölçekli olsa dahi kullanımına özgü yükler ve operasyon düzeni dikkate alınarak projelendirilmelidir.",
+    sections: [
+      {
+        heading: "Atölye faaliyetinin ve ekipman yerleşiminin tanımlanması",
+        paragraphs: [
+          "Atölye projelerinde öncelikle yapılacak işin niteliği belirlenmelidir. Metal işleme, araç bakım, marangozluk, montaj veya genel bakım faaliyetlerinin her biri farklı makine, tezgâh, depolama ve dolaşım gereksinimleri doğurur. Ekipmanların ağırlıkları, mesnet noktaları, çalışma sırasında oluşturduğu etkiler ve bakım alanları proje girdisi olarak alınmalıdır.",
+          "Makine yerleşimindeki değişiklikler döşeme yüklerini ve servis boşluklarını etkileyebilir. Bu nedenle proje başlangıcında sabit ekipmanlar ile ileride taşınabilecek ekipmanlar ayrıştırılmalı, tasarım kabulleri ve kullanım sınırları açıkça belirtilmelidir. Ağır tezgâhlar ve noktasal mesnet reaksiyonları, genel yayılı yüklerden ayrı olarak kontrol edilmelidir."
+        ]
+      },
+      {
+        heading: "Açıklıklar, kolon aksları ve net çalışma yüksekliği",
+        paragraphs: [
+          "Atölyelerde geniş ve kesintisiz çalışma alanı ihtiyacı kolon akslarını ve kiriş düzenini belirler. Araç girişleri, büyük kapılar, malzeme taşıma güzergâhları ve tezgâh yerleşimi kolonların konumunu sınırlayabilir. Kolon aralıkları büyütüldüğünde kiriş ve döşeme talepleri artacağından taşıyıcı sistem alternatifleri açıklık, kat yüksekliği, deformasyon ve maliyet bakımından karşılaştırılmalıdır.",
+          "Net çalışma yüksekliği, havalandırma kanalları, aydınlatma, kaldırma ekipmanları ve servis tesisatlarıyla birlikte değerlendirilmelidir. Kiriş alt kotları ve tesisat güzergâhları mimari kesitlerde çakışmayacak şekilde koordine edilmeli; taşıyıcı elemanlarda sonradan delik açılmasına ihtiyaç bırakılmamalıdır."
+        ]
+      },
+      {
+        heading: "Servis çukurları, kanallar ve döşeme yükleri",
+        paragraphs: [
+          "Araç bakım veya makine servisi yapılan atölyelerde döşeme içinde kanal, çukur, bakım platformu ve drenaj hattı bulunabilir. Bu boşluklar döşemenin sürekliliğini ve donatı düzenini etkiler. Çukur çevresindeki kirişleme, kenar donatısı, su yalıtımı ve araç yüklerinin aktarımı proje aşamasında çözülmelidir.",
+          "Döşeme tasarımında tekerlek yükleri, makine ayak reaksiyonları, depolanan malzemeler ve tekrarlı kullanım etkileri birlikte değerlendirilir. Alt temel ve zemin koşulları, döşemenin deformasyon ve çatlak davranışını etkilediğinden geoteknik verilerle koordinasyon kurulmalıdır."
+        ]
+      },
+      {
+        heading: "Titreşim, kaldırma ekipmanı ve özel etkiler",
+        paragraphs: [
+          "Darbeli veya dönen makineler çalışma sırasında titreşim oluşturabilir. Hassas ekipmanlarda üretici verileri, çalışma frekansı, dinamik kuvvetler ve izin verilen titreşim düzeyleri incelenmelidir. Makine temeli ile bina döşemesi arasındaki bağlantı, ekipman türüne ve titreşim aktarımının sınırlandırılması ihtiyacına göre tasarlanmalıdır.",
+          "Atölyede monoray, caraskal veya benzeri kaldırma ekipmanı bulunuyorsa kaldırma kapasitesi, mesnet reaksiyonları, yatay etkiler ve bağlantı detayları tasarım girdisi olmalıdır. Bu ekipmanların kiriş, kolon ve temele aktardığı kuvvetler taşıyıcı sistemin tamamında kontrol edilmelidir."
+        ]
+      },
+      {
+        heading: "Deprem tasarımı ve uygulama koordinasyonu",
+        paragraphs: [
+          "Atölye yapısında geniş kapı açıklıkları, tek katlı yüksek hacimler, ara katlar veya farklı rijitlikte bölümler bulunabilir. Taşıyıcı sistemin iki doğrultudaki yatay davranışı, burulma, kat ötelemeleri ve düşey sürekliliği analiz kapsamında incelenmelidir. Ekipman platformları ve asma katlar ana taşıyıcı sisteme getirdikleri ek etkilerle birlikte değerlendirilmelidir.",
+          "Statik paftalar; makine kaideleri, ankrajlar, servis çukurları, döşeme derzleri, gömülü plakalar ve tesisat boşluklarıyla koordine edilmelidir. Ekipman yerleşimindeki revizyonlar statik projeye işlenmeden sahada uygulanmamalıdır."
+        ]
+      }
+    ],
+    related: ["betonarme-fabrika-statik-projesi", "betonarme-statik-proje-sureci", "betonarme-temel-sistemleri", "betonarme-dosme-sistemleri"]
+  },
+  {
+    slug: "betonarme-tarimsal-yapi-statik-projesi",
+    title: "Betonarme Tarımsal Yapı Statik Projesi: Ahır, Depolama ve Üretim Tesisleri",
+    description: "Betonarme tarımsal yapılarda ahır, yem deposu, ürün işleme alanı, silo çevresi, nem, kimyasal etki ve temel tasarımı koşullarını inceleyin.",
+    category: "Yapı Türüne Göre Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Betonarme tarımsal yapı statik projesi; hayvancılık, ürün depolama, işleme ve tarımsal işletme faaliyetlerinin gerektirdiği yapıların taşıyıcı sistem tasarımını kapsar. Ahır, yem deposu, ürün işleme alanı, gübre ve sıvı depolama bölümleri farklı yük, nem ve çevresel etkilere maruz kalabilir. Tasarımda kullanım senaryosu, hijyen ve temizlik koşulları, zemin özellikleri ve malzeme dayanıklılığı birlikte değerlendirilmelidir.",
+    sections: [
+      {
+        heading: "Tarımsal işletme işlevlerinin ve yüklerin belirlenmesi",
+        paragraphs: [
+          "Tarımsal yapılarda ilk adım, yapının hangi faaliyete hizmet edeceğini ve bölümlerin nasıl kullanılacağını belirlemektir. Hayvan barınakları, yem depoları, ürün sınıflandırma alanları, soğuk depolar ve makine parkları farklı hareketli yükler ve ekipman ihtiyaçları doğurur. Depolanan ürünlerin istif yüksekliği, makine ağırlıkları ve servis araçlarının hareketi tasarım girdilerine dahil edilmelidir.",
+          "Silo, su deposu veya büyük yem haznesi gibi özel ekipmanlar yoğun ve belirli noktalarda toplanan yükler oluşturabilir. Üretici verileri, dolu ve boş çalışma durumları, mesnet reaksiyonları ve bağlantı koşulları tasarım öncesinde temin edilmelidir. Gelecekteki kapasite artışları da kullanım senaryosu içinde tanımlanmalıdır."
+        ]
+      },
+      {
+        heading: "Nem, yıkama ve çevresel dayanıklılık koşulları",
+        paragraphs: [
+          "Hayvancılık ve tarımsal üretim yapılarında yüksek nem, düzenli yıkama, organik atıklar ve bazı kimyasal maddeler betonarme elemanların dayanıklılık koşullarını etkileyebilir. Beton sınıfı, pas payı, çatlak kontrolü, yüzey koruması ve su yalıtımı maruz kalma koşullarına göre belirlenmelidir. Drenaj ve eğim detayları, suyun taşıyıcı elemanlarda birikmesini önleyecek şekilde çözülmelidir.",
+          "Gübre çukurları, sıvı depolama bölümleri ve yıkama alanlarında sıvı basıncı, sızdırmazlık ve kimyasal etki tasarımın parçasıdır. Bu bölümlerin çevre duvarları ve taban plakları dolu-boş durumlar ile olası dış zemin etkileri bakımından değerlendirilmelidir. Derz ve birleşim detayları yapısal süreklilik ve sızdırmazlık gereksinimlerini birlikte karşılamalıdır."
+        ]
+      },
+      {
+        heading: "Geniş açıklıklar, havalandırma ve çatı sistemi",
+        paragraphs: [
+          "Ahır ve tarımsal depolarda iç mekânın bölünmeden kullanılabilmesi için geniş açıklıklar istenebilir. Kolon aralıkları, çatı taşıyıcı düzeni, kapı açıklıkları ve ekipman güzergâhları birlikte planlanmalıdır. Betonarme çerçeve veya karma taşıyıcı çözümler, açıklık ve yük koşullarına göre değerlendirilirken çatı yükleri ve yatay sistem davranışı da hesaba katılmalıdır.",
+          "Doğal havalandırma açıklıkları, ışıklıklar ve çatı üstü ekipmanlar taşıyıcı sistemde boşluk ve ek yük oluşturabilir. Bu açıklıkların çevresindeki kiriş ve döşeme detayları projede gösterilmeli; güneş paneli, fan veya benzeri ekipmanların yükleri önceden tanımlanmalıdır."
+        ]
+      },
+      {
+        heading: "Temel ve zemin koşullarının değerlendirilmesi",
+        paragraphs: [
+          "Tarımsal tesisler çoğu zaman yerleşim alanı dışında veya farklı zemin koşullarına sahip arazilerde inşa edilir. Geoteknik etüt; zemin tabakalarını, yeraltı suyunu, taşıma gücünü ve oturma davranışını ortaya koymalıdır. Temel sistemi, üst yapı yükleri ile zemin koşulları birlikte değerlendirilerek seçilmeli; makine ve silo temelleri gerekiyorsa ayrı olarak incelenmelidir.",
+          "Sıvı depoları ve çukurlarda hidrostatik basınç, boş durumdaki dış zemin itkisi ve kaldırma etkisi gibi farklı yük durumları dikkate alınmalıdır. Temel ve perde birleşimleri, sızdırmazlık detayları ve zeminle temas eden yüzeylerin dayanıklılığı birlikte tasarlanmalıdır."
+        ]
+      },
+      {
+        heading: "Uygulama ve işletme değişiklikleri",
+        paragraphs: [
+          "Tarımsal işletmelerde ekipman, depolama kapasitesi ve üretim biçimi zaman içinde değişebilir. Statik proje, esas alınan kullanım yüklerini ve yapı elemanlarına müdahale sınırlarını açıkça belirtmelidir. Yeni makine, silo veya depo bölümü eklenmesi mevcut döşeme ve temellerin kapasitesini etkileyebileceğinden önceden mühendislik değerlendirmesi yapılmalıdır.",
+          "Uygulama paftalarında temel, çevre duvarı, döşeme, çatı mesnetleri, makine kaideleri, sıvı tutucu bölümler ve su yalıtımıyla ilişkili detaylar koordineli hazırlanmalıdır. Beton dökümü, derz uygulaması ve donatı yerleşimi maruz kalma koşullarına uygun kalite kontrolle yürütülmelidir."
+        ]
+      }
+    ],
+    related: ["betonarme-fabrika-statik-projesi", "betonarme-depo-lojistik-yapi-statik-projesi", "betonarme-temel-sistemleri", "betonarme-donati-detaylari"]
+  },
+  {
+    slug: "betonarme-egitim-yapisi-statik-projesi",
+    title: "Betonarme Eğitim Yapısı Statik Projesi: Okul ve Öğretim Binası Tasarımı",
+    description: "Betonarme okul ve eğitim yapılarında sınıf modülleri, koridorlar, merdivenler, çok amaçlı salonlar, deprem davranışı ve taşıyıcı sistem tasarımını inceleyin.",
+    category: "Yapı Türüne Göre Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Betonarme eğitim yapısı statik projesi; sınıflar, koridorlar, merdivenler, laboratuvarlar, çok amaçlı salonlar ve ortak kullanım alanlarının güvenli bir taşıyıcı sistem içinde çözülmesini gerektirir. Eğitim binalarında kullanıcı yoğunluğu, tekrarlanan mekân modülleri, geniş toplanma alanları ve farklı işlevlere sahip bölümler mimari ve statik koordinasyonu önemli hale getirir. Tasarım, ilgili mevzuat ve proje özelindeki kullanım koşulları esas alınarak yürütülmelidir.",
+    sections: [
+      {
+        heading: "Eğitim işlevlerinin taşıyıcı sisteme etkisi",
+        paragraphs: [
+          "Okul projelerinde sınıf ölçüleri, koridor genişlikleri, merdiven ve asansör çekirdekleri, laboratuvarlar ve ortak alanlar taşıyıcı aks düzenini belirler. Sınıf modüllerinin tekrarlanması kolon ve kiriş düzeninde süreklilik sağlayabilir; ancak çok amaçlı salon, yemekhane veya spor alanı gibi büyük hacimler farklı açıklık çözümleri gerektirebilir. Bu alanların geçişleri ve taşıyıcı sistem bağlantıları erken tasarım aşamasında ele alınmalıdır.",
+          "Laboratuvar ve atölye gibi özel kullanım alanlarında cihaz, tezgâh ve depolama yükleri standart sınıf alanlarından farklı olabilir. Bu bölümlerin yükleri ve tesisat gereksinimleri proje girdisi olarak alınmalı; döşeme ve kiriş tasarımı buna göre kontrol edilmelidir. Kullanım değişikliği ihtimali varsa esas alınan yükler ve sınırlar dokümante edilmelidir."
+        ]
+      },
+      {
+        heading: "Kat planı, merdiven ve dolaşım çekirdekleri",
+        paragraphs: [
+          "Koridorlar ve merdivenler eğitim yapılarında yoğun kullanılan dolaşım alanlarıdır. Merdiven kolları, sahanlıklar, asansör boşlukları ve düşey tesisat şaftları döşeme sürekliliğini etkiler. Bu elemanların taşıyıcı sisteme bağlantısı, döşeme boşluklarının çevre donatısı ve kiriş yerleşimi mimari planlarla birlikte çözülmelidir.",
+          "Katlar arasında farklılaşan planlar, çekirdeklerin yer değiştirmesi veya büyük boşluklar düşey taşıyıcı sürekliliğini etkileyebilir. Kolon ve perdelerin temele kadar devamlılığı, transfer gerektiren bölgeler ve rijitlik değişimleri üç boyutlu modelde doğru temsil edilmelidir."
+        ]
+      },
+      {
+        heading: "Çok amaçlı salonlar ve geniş açıklıklar",
+        paragraphs: [
+          "Konferans, tören veya etkinlik salonlarında kolonların azaltılması ve görüş alanının korunması için geniş açıklıklar gerekebilir. Bu alanlarda kiriş, döşeme veya farklı taşıyıcı çözümler açıklık ve kullanım yüklerine göre değerlendirilmelidir. Sehim, titreşim ve bağlantı detayları, salonun akustik ve mimari gereksinimleriyle birlikte ele alınmalıdır.",
+          "Spor salonu veya kapalı etkinlik alanı gibi yüksek hacimli bölümlerde çatı taşıyıcı düzeni, ekipman asma yükleri ve bakım erişimi de tasarım girdisidir. Aydınlatma, ses sistemi, havalandırma ve diğer asılı ekipmanların yükleri önceden tanımlanmalı; çatı ve ana taşıyıcı sisteme bağlantıları projede gösterilmelidir."
+        ]
+      },
+      {
+        heading: "Deprem davranışı ve yapısal düzen",
+        paragraphs: [
+          "Eğitim yapılarında kullanıcı yoğunluğu ve yapının işlevi nedeniyle taşıyıcı sistemin deprem davranışı özel önem taşır. Kütle ve rijitlik dağılımı, burulma, kat ötelemeleri, düşey düzensizlikler ve ikinci mertebe etkileri ilgili yönetmelik esaslarına göre incelenmelidir. Büyük salon boşlukları, açık zemin katlar ve farklı kat yükseklikleri sistem davranışına etkileri bakımından değerlendirilmelidir.",
+          "Perde ve çerçeve düzeni, iki ana doğrultuda yeterli rijitlik ve dayanım sağlayacak biçimde seçilmelidir. Döşeme diyaframının sürekliliği, merdiven ve çekirdek bağlantıları ile düşey taşıyıcı elemanların temele aktarımı birlikte kontrol edilmelidir. Analiz sonuçları mühendislik kontrolleriyle doğrulanmalıdır."
+        ]
+      },
+      {
+        heading: "Temel, uygulama ve disiplin koordinasyonu",
+        paragraphs: [
+          "Temel sistemi, zemin etüdü ve üst yapı yükleri dikkate alınarak belirlenir. Laboratuvar, arşiv, çok amaçlı salon veya teknik hacimlerden gelen farklı yükler temel reaksiyonlarını etkileyebilir. Toplam ve farklı oturma, temel-zemin etkileşimi ve komşu yapı koşulları tasarım kapsamında değerlendirilmelidir.",
+          "Mimari, mekanik, elektrik, akustik ve yangın projeleriyle koordinasyon; şaft, kanal, ekipman kaidesi, asma tavan ve döşeme boşluklarının taşıyıcı sisteme etkisini önceden çözmeyi sağlar. Uygulama paftalarında kalıp, donatı, merdiven, temel ve özel açıklık detayları açıkça gösterilmelidir."
+        ]
+      }
+    ],
+    related: ["betonarme-statik-proje-sureci", "betonarme-deprem-tasarimi", "betonarme-tasiyici-sistemler", "betonarme-dosme-sistemleri"]
+  },
+  {
+    slug: "betonarme-saglik-yapisi-statik-projesi",
+    title: "Betonarme Sağlık Yapısı Statik Projesi: Hastane ve Klinik Tasarımı",
+    description: "Betonarme hastane ve klinik projelerinde ağır cihaz yükleri, tesisat yoğunluğu, esnek plan, titreşim, yedek sistemler ve taşıyıcı sistem koordinasyonunu inceleyin.",
+    category: "Yapı Türüne Göre Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Betonarme sağlık yapısı statik projesi; poliklinik, klinik, laboratuvar, görüntüleme, yataklı servis ve teknik hacimlerin farklı yapısal gereksinimlerini birlikte ele alır. Sağlık yapılarında ağır cihazlar, yoğun mekanik ve elektrik tesisatı, değişebilen bölüm düzenleri ve işletmenin kesintisiz sürmesi ihtiyacı taşıyıcı sistem kararlarını etkiler. Proje, ilgili kullanım senaryoları ve ekipman verileri netleştirilerek disiplinler arası koordinasyonla hazırlanmalıdır.",
+    sections: [
+      {
+        heading: "Fonksiyon şeması ve teknik ekipman yükleri",
+        paragraphs: [
+          "Sağlık yapılarında görüntüleme odaları, laboratuvarlar, ameliyathaneler, yataklı servisler ve teknik hacimler farklı yük ve tesisat koşullarına sahiptir. Ağır tıbbi cihazların ağırlıkları, mesnet reaksiyonları, kurulum alanları ve üretici tarafından belirtilen titreşim koşulları proje girdisi olarak alınmalıdır. Cihazların yerleşimi belirlenmeden döşeme ve kiriş tasarımının tamamlanması uygun değildir.",
+          "Teknik hacimlerde jeneratör, klima santrali, su depoları ve diğer mekanik ekipmanlar yoğun yükler oluşturabilir. Bu yüklerin döşeme, kiriş, kolon ve temel sistemine aktarımı kontrol edilmeli; ekipman kaideleri ve ankraj detayları ilgili disiplinlerle koordine edilmelidir."
+        ]
+      },
+      {
+        heading: "Esnek plan ve tesisat sürekliliği",
+        paragraphs: [
+          "Sağlık yapılarında bölüm ihtiyaçları zaman içinde değişebilir. Muayene odaları, servis alanları veya laboratuvarların yeniden düzenlenmesi ihtimali, taşıyıcı sistemin ve tesisat şaftlarının planlanmasında dikkate alınmalıdır. Bununla birlikte esnek kullanım, taşıyıcı elemanların gelişigüzel kaldırılabileceği veya kesilebileceği anlamına gelmez; değişiklik sınırları proje dokümantasyonunda tanımlanmalıdır.",
+          "Mekanik ve elektrik tesisatının yoğunluğu nedeniyle döşeme boşlukları, şaftlar, kanal geçişleri ve asma tavan kotları erken aşamada belirlenmelidir. Büyük tesisat geçişleri kiriş ve döşeme donatısını etkileyebileceğinden taşıyıcı elemanlarda sonradan delik açılmasını önleyecek koordinasyon yapılmalıdır."
+        ]
+      },
+      {
+        heading: "Titreşim ve servis verilebilirlik",
+        paragraphs: [
+          "Hassas görüntüleme ve laboratuvar cihazları, çevredeki titreşimlerden etkilenebilir. Bu tür alanlarda cihaz üreticisinin belirttiği titreşim sınırları, cihazın çalışma koşulları ve komşu mekanik ekipmanların etkileri incelenmelidir. Gerekli görülen durumlarda döşeme rijitliği, açıklıklar, mesnet düzeni ve ekipman temelleri özel olarak değerlendirilir.",
+          "Döşeme sehimleri ve titreşimleri yalnızca taşıma gücü açısından değil, cihazların doğru çalışması ve mekânın kullanım koşulları açısından da önemlidir. Tasarım kabulleri cihaz verileri ve işletme gereksinimleriyle birlikte doğrulanmalıdır."
+        ]
+      },
+      {
+        heading: "Deprem performansı ve yapısal süreklilik",
+        paragraphs: [
+          "Sağlık yapılarında taşıyıcı sistemin deprem etkisindeki dayanım ve deformasyon davranışı, yapının işlevi ve kullanım hedefleriyle birlikte değerlendirilmelidir. Kütle ve rijitlik dağılımı, burulma, kat ötelemeleri, düşey süreksizlikler ve ikinci mertebe etkileri analiz kapsamında kontrol edilmelidir. Büyük teknik boşluklar ve farklı işlevdeki katlar sistem davranışına etkileri bakımından incelenmelidir.",
+          "Perde ve çerçeve sistemlerinin yerleşimi, yatay yüklerin temele güvenli aktarımını sağlayacak biçimde düzenlenmelidir. Döşeme diyaframları, çekirdekler, merdivenler ve düşey taşıyıcı elemanların bağlantıları bir bütün olarak ele alınmalıdır. Model sonuçları, yük yolu ve deformasyon davranışı açısından mühendislik kontrollerinden geçirilmelidir."
+        ]
+      },
+      {
+        heading: "Temel, teknik hacimler ve uygulama dokümantasyonu",
+        paragraphs: [
+          "Temel tasarımı, zemin etüdü ile üst yapıdan ve ağır ekipmanlardan gelen yükler dikkate alınarak yapılmalıdır. Jeneratör, su deposu ve benzeri ekipmanların temele etkileri; titreşim, oturma ve bakım koşullarıyla birlikte değerlendirilir. Yer altı teknik hacimleri varsa zemin itkisi, yeraltı suyu ve su yalıtımı detayları da projeye dahil edilmelidir.",
+          "Statik paftalar, mimari ve tesisat projeleriyle uyumlu olmalı; cihaz kaideleri, ankrajlar, döşeme boşlukları, şaftlar ve rezervasyonlar açıkça gösterilmelidir. Uygulama sırasında ekipman değişikliği veya bölüm düzeni revizyonu olduğunda taşıyıcı sisteme etkisi kontrol edilmeden sahada değişiklik yapılmamalıdır."
+        ]
+      }
+    ],
+    related: ["betonarme-statik-proje-sureci", "betonarme-analiz-modeli", "betonarme-deprem-tasarimi", "betonarme-dosme-sistemleri"]
+  },
+  {
+    slug: "betonarme-spor-sosyal-yapi-statik-projesi",
+    title: "Betonarme Spor ve Sosyal Tesis Statik Projesi: Salon, Tribün ve Ortak Alanlar",
+    description: "Betonarme spor ve sosyal tesislerde geniş açıklık, tribün yükleri, kalabalık kullanımı, titreşim, havuz ve çatı taşıyıcı sistem kararlarını inceleyin.",
+    category: "Yapı Türüne Göre Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Betonarme spor ve sosyal tesis statik projesi; spor salonu, tribün, çok amaçlı salon, yüzme havuzu ve ortak kullanım alanlarının farklı taşıyıcı sistem gereksinimlerini kapsar. Geniş açıklıklar, yoğun kullanıcı yükleri, hareketli ekipmanlar, tribün düzeni ve yüksek hacimli mekânlar statik tasarımın temel girdileridir. Yapı geometrisi, kullanım senaryosu ve işletme koşulları birlikte değerlendirilerek güvenli ve uygulanabilir bir sistem kurulmalıdır.",
+    sections: [
+      {
+        heading: "Spor ve sosyal kullanım senaryolarının belirlenmesi",
+        paragraphs: [
+          "Tesisin kapalı spor salonu, fitness alanı, çok amaçlı etkinlik mekânı, tribünlü salon veya sosyal merkez olarak kullanılması taşıyıcı sistem kararlarını değiştirir. Kullanıcı yoğunluğu, hareketli ekipmanlar, sahne veya platform düzeni ve depolama alanları proje başlangıcında tanımlanmalıdır. Birden fazla işlevin aynı yapıda bulunması halinde her alanın yük ve açıklık gereksinimleri ayrı değerlendirilmelidir.",
+          "Spor alanlarında zeminin düz ve engelsiz olması istenebilir; bu durum kolon yerleşimi ve açıklıkların büyümesine yol açabilir. Taşıyıcı sistem alternatifleri, kiriş yüksekliği, döşeme davranışı, çatı açıklığı ve mimari hacim gereksinimleriyle birlikte karşılaştırılmalıdır."
+        ]
+      },
+      {
+        heading: "Geniş açıklıklar ve çatı taşıyıcı sistemi",
+        paragraphs: [
+          "Spor salonları ve çok amaçlı hacimlerde iç mekânı kolonsuz geçmek için geniş açıklıklı çatı çözümleri gerekebilir. Betonarme kiriş, plak veya karma taşıyıcı seçenekler; açıklık, yapı yüksekliği, yükler, deformasyon ve imalat koşullarına göre değerlendirilir. Çatı kaplaması, yalıtım, kar ve rüzgâr etkileri ile bakım yükleri ilgili tasarım esaslarına göre tanımlanmalıdır.",
+          "Aydınlatma, skor tabelası, ses sistemi, havalandırma ve hareketli spor ekipmanlarının asılı yükleri çatı sistemine aktarılabilir. Bu ekipmanların ağırlıkları, mesnet noktaları ve bakım koşulları proje aşamasında belirlenmelidir. Sonradan eklenen askı ve platformların ana taşıyıcı sisteme etkisi ayrıca kontrol edilmelidir."
+        ]
+      },
+      {
+        heading: "Tribünler, kalabalık yükleri ve titreşim",
+        paragraphs: [
+          "Tribünlü yapılarda oturma düzeni, basamak geometrisi, dolaşım alanları ve kullanıcı yoğunluğu taşıyıcı sistem tasarımını etkiler. Tribün elemanları ve bunların mesnetleri, ilgili hareketli yükler ve yatay etkiler altında değerlendirilmelidir. Tribünlerin ana taşıyıcı sisteme bağlantısı ve yüklerin kolon, perde ve temele aktarımı açık biçimde tanımlanmalıdır.",
+          "Ritmik hareket, toplu kullanım veya etkinlik kaynaklı dinamik etkiler bazı salonlarda titreşim ve servis verilebilirlik kontrollerini önemli hale getirebilir. Döşeme açıklıkları, rijitlik, doğal titreşim özellikleri ve kullanım koşulları birlikte değerlendirilmelidir. Gerekli tasarım kabulleri ilgili standart ve proje verilerine dayandırılmalıdır."
+        ]
+      },
+      {
+        heading: "Havuz ve ıslak hacimlerin özel tasarımı",
+        paragraphs: [
+          "Yüzme havuzu, su deposu, duş ve ıslak hacimler yapıya önemli su yükleri ve sızdırmazlık gereksinimleri getirir. Havuz tabanı ve çevre duvarları dolu ve boş durumlar, su basıncı, zemin itkisi ve olası kaldırma etkileri bakımından değerlendirilmelidir. Betonarme kesitlerin çatlak kontrolü ve su yalıtımı detayları birlikte tasarlanmalıdır.",
+          "Havuz makine dairesi, filtre ekipmanları ve su tesisatı için ayrılan teknik alanların yükleri ve döşeme boşlukları proje başında belirlenmelidir. Su kaçaklarının taşıyıcı elemanlara ve komşu mekânlara etkisini azaltacak derz, kaplama ve drenaj detayları mimari ve mekanik projelerle koordine edilmelidir."
+        ]
+      },
+      {
+        heading: "Deprem tasarımı ve uygulama detayları",
+        paragraphs: [
+          "Spor ve sosyal tesislerde yüksek hacimli salonlar, tribünler, asma katlar ve farklı kat yükseklikleri taşıyıcı sistemin kütle ve rijitlik dağılımını etkileyebilir. Perde ve çerçeve düzeni, burulma, kat ötelemeleri, diyafram davranışı ve ikinci mertebe etkileri analiz kapsamında kontrol edilmelidir. Büyük açıklıklı bölümlerin ana taşıyıcı sisteme bağlantısı doğru modellenmelidir.",
+          "Uygulama paftalarında tribün kesitleri, çatı mesnetleri, ekipman ankrajları, havuz detayları, merdivenler ve temel bağlantıları açıkça gösterilmelidir. Mimari, mekanik, elektrik ve akustik gereksinimlerin taşıyıcı sistemle çakışmaması için koordinasyon ve revizyon takibi birlikte yürütülmelidir."
+        ]
+      }
+    ],
+    related: ["betonarme-statik-proje-sureci", "betonarme-tasiyici-sistemler", "betonarme-deprem-tasarimi", "betonarme-temel-sistemleri"]
+  },
+  {
+    slug: "betonarme-kamu-hizmet-yapisi-statik-projesi",
+    title: "Betonarme Kamu Hizmet Yapısı Statik Projesi: İdari ve Toplum Kullanım Binaları",
+    description: "Betonarme kamu yapılarında idari birimler, arşivler, toplantı salonları, yoğun kullanıcı alanları ve değişken işlevlerin statik projeye etkisini inceleyin.",
+    category: "Yapı Türüne Göre Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Betonarme kamu hizmet yapısı statik projesi; idari binalar, belediye hizmet yapıları, toplum merkezleri ve farklı kamusal işlevlere sahip yapıların taşıyıcı sistem tasarımını kapsar. Bu yapılarda ofis alanları, arşivler, toplantı salonları, vatandaş hizmet birimleri ve ortak kullanım hacimleri farklı yük ve açıklık gereksinimleri oluşturabilir. Tasarım, yapının mevcut işlevini ve öngörülen kullanım değişikliklerini dikkate alan bütüncül bir mühendislik yaklaşımıyla yürütülmelidir.",
+    sections: [
+      {
+        heading: "Kamu yapısının işlevsel bölümlenmesi",
+        paragraphs: [
+          "İdari ofisler, arşivler, toplantı salonları, bekleme alanları ve hizmet bankoları farklı kullanım yoğunluklarına ve mekânsal gereksinimlere sahiptir. Arşiv ve depolama alanlarında raf ve dosya yükleri, toplantı veya çok amaçlı salonlarda ise daha geniş açıklıklar ve yoğun kullanıcı yükleri gündeme gelebilir. Bu işlevler proje başlangıcında belirlenmeli ve yük kabulleri buna göre tanımlanmalıdır.",
+          "Kamu yapılarında zaman içinde birimlerin taşınması veya kullanım biçiminin değişmesi olasıdır. Taşıyıcı sistemin esnekliği ve tesisat şaftlarının düzeni bu ihtiyaca cevap verecek şekilde planlanabilir; ancak kullanım esnekliği taşıyıcı elemanların kaldırılabileceği anlamına gelmez. Projede izin verilen kullanım koşulları açıkça belirtilmelidir."
+        ]
+      },
+      {
+        heading: "Açık ofis, toplantı salonu ve arşiv alanları",
+        paragraphs: [
+          "Açık ofis düzenleri bölme duvarlarının değişmesine imkân tanırken döşeme yükleri, asma tavanlar ve tesisat güzergâhları bakımından koordinasyon gerektirir. Toplantı ve çok amaçlı salonlarda kolonların azaltılması için büyük açıklıklar istenebilir. Kiriş ve döşeme çözümleri sehim, titreşim ve mimari net yükseklik koşullarıyla birlikte değerlendirilmelidir.",
+          "Arşiv alanlarında sabit veya hareketli raf sistemleri yoğun ve belirli bölgelere etkiyen yükler oluşturabilir. Raf üreticisinin verdiği reaksiyonlar ve kullanım senaryosu dikkate alınmalı; döşeme, kiriş ve temel sisteminin bu yükleri taşıyabildiği kontrol edilmelidir. Arşiv yerleşimindeki değişiklikler mevcut kapasite sınırlarını aşmamalıdır."
+        ]
+      },
+      {
+        heading: "Taşıyıcı sistem ve deprem davranışı",
+        paragraphs: [
+          "Kamu binalarında farklı kat işlevleri, büyük salonlar, açık giriş holleri ve cephe düzenleri kütle ve rijitlik dağılımını değiştirebilir. Kolon ve perdelerin iki ana doğrultuda dengeli yerleşimi, düşey süreklilik, burulma ve kat ötelemeleri analiz kapsamında incelenmelidir. Transfer gerektiren bölgeler ve büyük döşeme boşlukları sistem davranışına etkileriyle birlikte modellenmelidir.",
+          "Deprem tasarımında taşıyıcı sistemin dayanım ve süneklik koşulları ilgili mevzuata göre kontrol edilir. Döşeme diyaframlarının yatay kuvvetleri düşey taşıyıcılara aktarabilmesi, merdiven ve çekirdek bağlantıları ile temel reaksiyonları birlikte değerlendirilmelidir. Analiz sonuçları yük yolu, deformasyon şekli ve eleman kapasiteleri bakımından doğrulanmalıdır."
+        ]
+      },
+      {
+        heading: "Temel ve teknik hacimlerin tasarımı",
+        paragraphs: [
+          "Temel sistemi, geoteknik etüt raporu ve üst yapı yükleri dikkate alınarak belirlenir. Arşiv, toplantı salonu, teknik hacim ve ağır ekipman alanlarından gelen farklı yükler temel tabanındaki gerilme dağılımını etkileyebilir. Taşıma gücü, toplam ve farklı oturma, yeraltı suyu ve komşu yapı koşulları birlikte incelenmelidir.",
+          "Jeneratör, su deposu, elektrik odası ve mekanik ekipman alanları için kaide ve ankraj ihtiyaçları proje girdisi olmalıdır. Bodrum kat bulunuyorsa çevre perdeleri, zemin itkisi, su yalıtımı ve kazı koşulları ana yapı temel tasarımıyla koordine edilmelidir."
+        ]
+      },
+      {
+        heading: "Uygulama paftaları ve disiplin koordinasyonu",
+        paragraphs: [
+          "Kamu yapısı statik projesinde kalıp ve donatı paftaları, kolon-perde aplikasyonları, merdivenler, temel detayları, büyük açıklıklar ve ekipman kaideleri açık biçimde gösterilmelidir. Mimari, mekanik, elektrik, yangın ve erişilebilirlik düzenlemeleriyle taşıyıcı sistem arasında koordinasyon sağlanmalıdır.",
+          "İhale, uygulama ve işletme aşamalarında oluşabilecek revizyonlar kontrollü olarak projeye işlenmelidir. Taşıyıcı elemanlarda kesme, delme veya kesit değişikliği gibi müdahaleler, yetkin mühendislik değerlendirmesi ve gerekli proje revizyonu olmadan uygulanmamalıdır."
+        ]
+      }
+    ],
+    related: ["betonarme-statik-proje-sureci", "betonarme-tasiyici-sistemler", "betonarme-deprem-tasarimi", "betonarme-temel-sistemleri"]
+  },
+
 ];
