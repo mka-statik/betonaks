@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import { SITE } from '@/lib/site';
 import { services, getService } from '@/lib/services';
+import { getArticle } from '@/lib/articles-all';
 import { buildMetadata, breadcrumbJsonLd } from '@/lib/seo';
 
 export const dynamicParams = false;
@@ -31,6 +32,8 @@ export default async function ServicePage({ params }: {
   if (!service) notFound();
 
   const related = service.related.map(getService)
+    .filter((item): item is NonNullable<typeof item> => Boolean(item));
+  const relatedGuides = (service.relatedGuides ?? []).map(getArticle)
     .filter((item): item is NonNullable<typeof item> => Boolean(item));
 
   const serviceJsonLd = {
@@ -82,6 +85,16 @@ export default async function ServicePage({ params }: {
         <p><a href="tel:+905365930955">0536 593 09 55</a></p>
         <p><a href="https://wa.me/905365930955" target="_blank" rel="noopener noreferrer">WhatsApp üzerinden iletişim</a></p>
       </section>
+      {relatedGuides.length > 0 && (
+        <aside className="related">
+          <h2>İlgili teknik rehberler</h2>
+          <ul>
+            {relatedGuides.map((item) => (
+              <li key={item.slug}><a href={`/rehber/${item.slug}`}>{item.title}</a></li>
+            ))}
+          </ul>
+        </aside>
+      )}
       {related.length > 0 && (
         <aside className="related">
           <h2>İlgili mühendislik hizmetleri</h2>

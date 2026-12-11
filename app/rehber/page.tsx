@@ -29,6 +29,8 @@ export default function GuideIndexPage() {
         ile yürürlükteki mevzuat esas alınarak verilmelidir.
       </p>
 
+      <p className="guide-index-intro"><Link href="/hizmetler">Betonarme statik proje ve mühendislik hizmetlerinin kapsamını inceleyin.</Link></p>
+
       <div className="guide-category-list" aria-label="Rehber kategorileri">
         {categories.map((category) => (
           <span key={category}>{category}</span>
