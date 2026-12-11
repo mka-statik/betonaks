@@ -1,0 +1,1 @@
+export const SITE = { name: 'BETON AKS', legalName: 'MKA Statik Proje Ofisi', engineer: 'İnşaat Mühendisi Mert Kaan Arı', city: 'Bursa', url: process.env.NEXT_PUBLIC_SITE_URL || 'https://betonaks.vercel.app', description: 'Betonarme yapı mühendisliği, statik proje tasarımı ve teknik rehberler.' } as const;
