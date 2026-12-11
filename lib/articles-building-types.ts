@@ -566,5 +566,61 @@ export const buildingTypeArticles: Article[] = [
     ],
     related: ["betonarme-statik-proje-sureci", "betonarme-tasiyici-sistemler", "betonarme-deprem-tasarimi", "betonarme-temel-sistemleri"]
   },
+,
+
+  {
+    slug: "bursa-nilufer-betonarme-statik-proje",
+    title: "Nilüfer Betonarme Statik Proje: Konut, Ticari Yapı ve Sanayi Tesisleri",
+    description: "Nilüfer'de betonarme statik proje ve taşıyıcı sistem tasarımı; konut, ticari yapı, fabrika, atölye ve mevcut bina değerlendirme süreçleri.",
+    category: "Bursa ve İlçelerinde Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Nilüfer, Bursa'nın konut, ticaret ve sanayi kullanımlarının bir arada bulunduğu ilçelerinden biridir. İlçede Bursa Organize Sanayi Bölgesi, Nilüfer Organize Sanayi Bölgesi, Hasanağa Organize Sanayi Bölgesi, Kayapa Organize Sanayi Bölgesi ve Bursa Deri İhtisas ve Karma Organize Sanayi Bölgesi gibi farklı üretim alanları bulunur. Bu çeşitlilik, betonarme statik proje çalışmalarında tek tip bir çözüm yerine yapının kullanımına, açıklıklarına, ekipman yüklerine, zemin verilerine ve mimari gereksinimlerine göre tasarım yapılmasını gerektirir.",
+    sections: [
+      {
+        heading: "Nilüfer'de betonarme proje ihtiyacının yapı türüne göre değerlendirilmesi",
+        paragraphs: [
+          "Nilüfer'de konut, apartman, villa, ofis, mağaza, showroom, depo ve üretim yapıları farklı taşıyıcı sistem ihtiyaçları doğurur. Konut projelerinde kat planı, otopark veya ticari zemin kat, merdiven-asansör çekirdeği ve tesisat boşlukları öne çıkarken; ticari yapılarda açık plan, geniş vitrin açıklıkları ve değişebilen kullanım düzenleri belirleyici olabilir. Statik proje, yapının yalnızca mevcut mimari çizimine göre değil, öngörülen kullanım senaryosu ve yük aktarım düzenine göre hazırlanmalıdır.",
+          "Yeni yapı tasarımında ilk adım, mimari ve geoteknik verilerin birlikte incelenmesidir. Aks düzeni, kat yükseklikleri, açıklıklar, malzeme kabulleri, zemin etüt raporu ve deprem tasarım girdileri netleştirilmeden taşıyıcı sistem kararı kesinleştirilmemelidir. Her parselin plan koşulları ve zemin özellikleri kendi verileri üzerinden değerlendirilmelidir; ilçe genelindeki bilgiler belirli bir parselin zemin veya imar koşulunu tek başına tanımlamaz."
+        ]
+      },
+      {
+        heading: "Sanayi alanlarında fabrika, atölye ve üretim tesisi tasarımı",
+        paragraphs: [
+          "Nilüfer'deki organize sanayi alanlarında otomotiv, makine, metal, kimya ve farklı imalat kollarına yönelik tesisler bulunur. Bu yapılarda üretim hattı yerleşimi, makine mesnet reaksiyonları, ağır hizmet döşemeleri, ekipman platformları, servis kanalları ve varsa kaldırma sistemleri statik proje girdileri arasında yer alır. Bursa OSB ve Nilüfer OSB gibi alanlarda üretim yapısının sektörü kadar makine parkının gerçek yükleri ve işletme düzeni de tasarımı belirler.",
+          "Fabrika ve atölyelerde geniş açıklık ihtiyacı, kolon akslarını ve kiriş düzenini etkiler. Ağır makineler veya tekrarlı dinamik etkiler söz konusuysa yalnızca genel bina yükleriyle yetinilmemeli; üretici verileri, çalışma koşulları ve mesnet kuvvetleri incelenmelidir. Makine temelleri, zemin döşemeleri ve ana taşıyıcı sistem arasındaki etkileşim proje özelinde çözülmelidir."
+        ]
+      },
+      {
+        heading: "Konut, villa ve ticari yapılarda taşıyıcı sistem kararları",
+        paragraphs: [
+          "Konut ve villa projelerinde mimari esneklik, geniş salon açıklıkları, balkon ve konsollar, bodrum katlar, teraslar ve farklı kat kotları taşıyıcı sistem düzenini etkileyebilir. Kolon ve perde yerleşimi, döşeme sistemi ve temel çözümü birlikte değerlendirilmelidir. Özellikle açık zemin kat, büyük cephe boşlukları veya katlar arasında değişen planlar varsa düşey süreklilik ve rijitlik dağılımı analiz aşamasında kontrol edilmelidir.",
+          "Ofis, mağaza ve showroom gibi ticari yapılarda açık plan ihtiyacı, vitrin açıklıkları, asma katlar, bölme duvarları ve tesisat yoğunluğu öne çıkar. Kiriş ve döşeme tasarımında dayanımın yanında sehim, çatlak ve titreşim koşulları da dikkate alınmalıdır. Sonradan değişebilecek kiracı düzeni için kullanım yükleri ve taşıyıcı sisteme müdahale sınırları proje dokümantasyonunda açıkça belirtilmelidir."
+        ]
+      },
+      {
+        heading: "Mevcut betonarme binalarda inceleme ve performans değerlendirmesi",
+        paragraphs: [
+          "Nilüfer'deki mevcut konut, ticari veya sanayi yapılarında kullanım değişikliği, ilave kat talebi, hasar gözlemi, tadilat veya güçlendirme ihtiyacı ortaya çıkabilir. Bu tür çalışmalarda önce yapının mevcut durumu belirlenmeli; mevcut projeler, rölöve, malzeme bilgileri, donatı tespiti, hasarlar ve geçmiş müdahaleler birlikte değerlendirilmelidir. Yeni yapı tasarımında kullanılan varsayımlar mevcut binaya doğrudan aktarılmamalıdır.",
+          "Performans analizi, yapının mevcut verileri ve hedeflenen değerlendirme yöntemi üzerinden yürütülür. Analiz sonuçlarına göre güçlendirme gereksinimi oluşursa kolon veya kiriş mantolama, perde ilavesi, çelik veya FRP gibi müdahaleler bütün taşıyıcı sistem üzerindeki etkileriyle incelenmelidir. Yalnızca tek bir elemanın güçlendirilmesi, yapı genelinde yeterli performans sağlandığını tek başına göstermez."
+        ]
+      },
+      {
+        heading: "Nilüfer'de statik proje için gerekli teknik veriler",
+        paragraphs: [
+          "Proje başlangıcında güncel mimari çizimler, yapı kullanım amacı, kat ve kesit bilgileri, açıklıklar, malzeme kabulleri ve varsa mevcut taşıyıcı sisteme ait belgeler temin edilmelidir. Yeni yapılarda geoteknik etüt raporu, parsel ve plan bilgileri, kotlar ve çevre yapı koşulları tasarım girdileri arasındadır. Sanayi tesislerinde makine listesi, ekipman yükleri, üretim yerleşimi, vinç veya kaldırma sistemi verileri ayrıca istenir.",
+          "İmar durumu, plan notları, ruhsat koşulları ve parsel bazındaki resmi bilgiler ilgili yetkili kurumlardan doğrulanmalıdır. Bu sayfa ilçe ölçeğinde genel mühendislik çerçevesi sunar; belirli bir parsel için zemin sınıfı, temel tipi, yapılaşma hakkı veya izin koşulu belirlemez. Tasarım kararları proje özelindeki belgeler ve yürürlükteki mevzuatla oluşturulur."
+        ]
+      },
+      {
+        heading: "MKA Statik Proje Ofisi ile Nilüfer'de mühendislik çalışmaları",
+        paragraphs: [
+          "MKA Statik Proje Ofisi, Nilüfer ve Bursa genelinde betonarme yapıların statik proje ve taşıyıcı sistem tasarımı, mevcut bina performans analizi ve güçlendirme değerlendirmesi kapsamında mühendislik çalışmaları yürütür. Proje kapsamı; yapının kullanımına, mimari ve geoteknik verilerine, mevcut durumuna ve işverenin teknik ihtiyaçlarına göre belirlenir.",
+          "İlk değerlendirme için mimari proje veya mevcut yapı belgeleri, yapı türü ve planlanan çalışma kapsamı paylaşılabilir. Teknik inceleme sonrasında gerekli proje girdileri ve izlenecek mühendislik adımları netleştirilir."
+        ]
+      }
+    ],
+    related: ["betonarme-statik-proje-sureci", "betonarme-konut-statik-projesi", "betonarme-villa-statik-projesi", "betonarme-ticari-yapi-statik-projesi", "betonarme-fabrika-statik-projesi", "mevcut-betonarme-bina-performans-analizi"]
+  },
 
 ];
