@@ -21,7 +21,9 @@ export function getVisual(slug = '', category = ''): Visual {
 }
 export function getSecondaryVisual(slug = '', category = ''): Visual {
   const key = (slug + ' ' + category).toLocaleLowerCase('tr');
+  if (/iletisim/.test(slug)) return visuals.interior;
   if (/akustik|gürültü|ses yalıt/.test(key)) return visuals.apartment;
+  if (/teknik rehber/.test(key)) return visuals.scaffold;
   if (/fabrika|endüstri|çelik|depo|hangar|makine|atölye/.test(key)) return visuals.steelHall;
   if (/temel|iksa|zemin/.test(key)) return visuals.concrete;
   if (/bursa|ilçe|konut|villa|apartman|ticari/.test(key)) return visuals.concrete;
