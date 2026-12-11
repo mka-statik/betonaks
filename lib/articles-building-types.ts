@@ -626,5 +626,261 @@ export const buildingTypeArticles: Article[] = [
     ],
     related: ["betonarme-statik-proje-sureci", "betonarme-konut-statik-projesi", "betonarme-villa-statik-projesi", "betonarme-ticari-yapi-statik-projesi", "betonarme-fabrika-statik-projesi", "mevcut-betonarme-bina-performans-analizi"]
   },
+,
+
+  {
+    slug: "bursa-osmangazi-betonarme-statik-proje",
+    title: "Osmangazi Betonarme Statik Proje: Konut, Ticari Yapı ve Demirtaş Sanayi Bölgesi",
+    description: "Osmangazi'de betonarme statik proje; konut, ticari yapı, Demirtaş sanayi tesisleri, tekstil yapıları ve mevcut bina performans değerlendirmesi.",
+    category: "Bursa ve İlçelerinde Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Osmangazi, Bursa'nın yoğun kentsel kullanımları ile üretim ve ticaret alanlarının bir arada bulunduğu ilçelerindendir. Demirtaş Organize Sanayi Bölgesi ve tekstil odaklı TOSAB gibi sanayi alanları, ilçedeki yapı ihtiyaçlarının yalnızca konut ve ticari binalarla sınırlı olmadığını gösterir. Betonarme statik proje çalışmaları; yapının işlevine, mevcut veya planlanan taşıyıcı sistemine, kullanım yüklerine ve parsel bazındaki teknik verilere göre ele alınmalıdır.",
+    sections: [
+      {
+        heading: "Osmangazi'de yapı türüne göre statik proje ihtiyaçları",
+        paragraphs: [
+          "İlçede konut, apartman, ticari birim, ofis, depo ve üretim tesisi gibi farklı yapı türleri için taşıyıcı sistem tasarımı gerekebilir. Konut yapılarında kat düzeni, otopark, zemin kat kullanımı ve düşey taşıyıcı sürekliliği öne çıkarken; ticari yapılarda açık plan, vitrin boşlukları, asma katlar ve değişken kullanım yükleri önem kazanır. Her yapı türü için aynı kolon-perde düzeninin kullanılması doğru bir yaklaşım değildir.",
+          "Yeni proje hazırlığında mimari planlar, yapı kullanım amacı, kat yükseklikleri, açıklıklar, geoteknik etüt raporu ve ilgili resmi plan verileri birlikte incelenmelidir. Parsel bazında zemin koşulları veya imar hükümleri ilçe genellemesiyle belirlenemez; ilgili belgeler proje başlangıcında doğrulanmalıdır."
+        ]
+      },
+      {
+        heading: "Demirtaş sanayi çevresinde fabrika ve üretim yapıları",
+        paragraphs: [
+          "Demirtaş Organize Sanayi Bölgesi, Osmangazi'de yer alan önemli üretim alanlarından biridir. Bursa Yatırım Destek Ofisi kayıtlarında bölgede tekstil, makine ve metal sektörlerinin yoğunlaştığı belirtilir. Bu tür tesislerde üretim makineleri, ekipman platformları, ağır hizmet döşemeleri, malzeme depolama ve varsa kaldırma sistemleri statik proje girdilerini oluşturur.",
+          "Makine yükleri yalnızca toplam ağırlık olarak değerlendirilmemelidir. Mesnet reaksiyonları, çalışma sırasında oluşan dinamik etkiler, ankrajlar ve bakım alanları üretici verileri üzerinden incelenmelidir. Geniş açıklık ve yüksek net iç hacim ihtiyacı kolon akslarını etkiler; taşıyıcı sistem alternatifleri açıklık, rijitlik, deformasyon ve imalat koşullarıyla birlikte karşılaştırılmalıdır."
+        ]
+      },
+      {
+        heading: "Tekstil ve ticari yapılarda döşeme ve tesisat koordinasyonu",
+        paragraphs: [
+          "Tekstil ve benzeri üretim yapılarında makine yerleşimi, proses hatları, depolama ve tesisat güzergâhları döşeme ve kiriş düzenini etkileyebilir. Boyahane veya kimyasal işlem içeren alanlarda ekipman yükleri, sıvı tutucu bölümler, drenaj ve malzeme dayanıklılığı proje özelinde değerlendirilmelidir. Çevresel etki sınıfı ve koruma önlemleri gerçek maruz kalma koşullarına göre belirlenmelidir.",
+          "Ticari ve ofis yapılarında ise bölme duvarlarının değişebilirliği, mekanik cihazlar, asma tavanlar ve döşeme boşlukları taşıyıcı sistemle koordine edilmelidir. Tesisat geçişleri için kiriş veya döşemede sonradan kesme ve delme ihtiyacı doğmaması amacıyla mimari, mekanik ve elektrik projeleri birlikte incelenmelidir."
+        ]
+      },
+      {
+        heading: "Mevcut betonarme yapıların performans analizi",
+        paragraphs: [
+          "Mevcut binalarda kullanım değişikliği, tadilat, ilave yük, hasar gözlemi veya güçlendirme ihtiyacı ortaya çıkabilir. Bu çalışmalarda mevcut projeler, rölöve, malzeme özellikleri, donatı tespiti, hasar durumu ve geçmiş müdahaleler bir arada değerlendirilmelidir. Yapının fiili durumu belirlenmeden yalnızca eski proje paftalarına dayanarak performans sonucu çıkarılmamalıdır.",
+          "Performans analizi sonucunda güçlendirme gerekirse mantolama, perde ilavesi, çelik veya FRP çözümleri bütün taşıyıcı sistem üzerindeki etkileriyle değerlendirilir. Müdahalenin temel, birleşim ve komşu elemanlara etkisi de kontrol edilmelidir."
+        ]
+      },
+      {
+        heading: "Osmangazi'de proje hazırlığı ve gerekli belgeler",
+        paragraphs: [
+          "Yeni yapılar için güncel mimari proje, geoteknik etüt raporu, yapı kullanım amacı, kat ve kesit bilgileri, malzeme kabulleri ve parselin resmi plan verileri gerekir. Sanayi yapılarında bunlara ek olarak makine listesi, ekipman reaksiyonları, proses yerleşimi ve varsa vinç veya kaldırma sistemi bilgileri temin edilmelidir.",
+          "MKA Statik Proje Ofisi, Bursa genelinde betonarme statik proje, taşıyıcı sistem tasarımı, mevcut yapı performans analizi ve güçlendirme değerlendirmesi kapsamında mühendislik çalışmaları yürütür. Proje kapsamı, yapı türü ve teknik belgeler incelendikten sonra belirlenir."
+        ]
+      }
+    ],
+    sources: [
+      { label: "Bursa Yatırım Destek Ofisi – Organize Sanayi Bölgeleri ve sektör bilgileri", url: "https://bursainvest.gov.tr/tr/yatirim-bolgeleri/organize-sanayi-bolgeleri/" }
+    ],
+    related: ["betonarme-statik-proje-sureci", "betonarme-fabrika-statik-projesi", "betonarme-ticari-yapi-statik-projesi", "mevcut-betonarme-bina-performans-analizi"]
+  },
+  {
+    slug: "bursa-yildirim-betonarme-statik-proje",
+    title: "Yıldırım Betonarme Statik Proje: Atölye, Tekstil ve Kentsel Yapılar",
+    description: "Yıldırım'da betonarme statik proje; küçük sanayi, oto atölyeleri, tekstil ve hazır giyim üretimi, ticari yapılar ve konut binaları için mühendislik yaklaşımı.",
+    category: "Bursa ve İlçelerinde Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Yıldırım ilçesinde konut ve ticari yapıların yanında oto sanatkârları, makine ve parça üretimi, tekstil, mobilya ve hazır giyim faaliyetleri de bulunur. Bu çeşitlilik, betonarme statik proje çalışmalarında atölye, küçük üretim tesisi, depo, mağaza ve çok katlı konut gibi farklı yapı türlerinin ayrı ihtiyaçlarla değerlendirilmesini gerektirir. Taşıyıcı sistem tasarımı, yapının gerçek kullanımına ve proje verilerine göre oluşturulmalıdır.",
+    sections: [
+      {
+        heading: "Yıldırım'da küçük sanayi ve atölye yapılarının tasarımı",
+        paragraphs: [
+          "Yıldırım Belediyesi tarafından yayımlanan ilçe ekonomisi bilgilerinde Oto Sanatkarları Küçük Sanayi Sitesi, karoser, otomobil ve makine parçası üretimi ile mobilya ve tekstil faaliyetleri öne çıkarılır. Bu tür çalışma alanlarında araç girişleri, servis çukurları, tezgâh ve makine yükleri, depolama düzeni ve kaldırma ekipmanları statik proje girdileri arasında yer alır.",
+          "Atölye yapılarında kolon aralıkları ve net çalışma yüksekliği, üretim akışını engellemeyecek şekilde planlanırken taşıyıcı sistem rijitliği ve düşey yük yolu korunmalıdır. Makine mesnet reaksiyonları ve dinamik etkiler üretici verileriyle belirlenmeli; ağır ekipmanlar için döşeme veya ayrı makine temeli seçenekleri değerlendirilmelidir."
+        ]
+      },
+      {
+        heading: "Tekstil, hazır giyim ve mobilya üretim alanları",
+        paragraphs: [
+          "Tekstil ve hazır giyim üretiminde kesim, dikim, paketleme, depolama ve sevkiyat alanları farklı kullanım düzenlerine sahip olabilir. Üretim makineleri, raflar, ara katlar ve tesisat sistemleri döşeme yüklerini ve boşluk yerleşimini etkiler. Mobilya ve ahşap işleme alanlarında ise malzeme stokları, makineler ve taşıma güzergâhları tasarım girdisi olarak dikkate alınmalıdır.",
+          "Üretim alanlarının sonradan büyütülmesi veya farklı makine yerleşimine geçilmesi planlanıyorsa esas alınan yükler ve kullanım sınırları proje dokümantasyonunda belirtilmelidir. Taşıyıcı elemanlarda sonradan boşluk açılması veya kolon-kiriş kesitlerine müdahale edilmesi, mühendislik değerlendirmesi olmadan uygulanmamalıdır."
+        ]
+      },
+      {
+        heading: "Konut ve ticari binalarda taşıyıcı sistem düzeni",
+        paragraphs: [
+          "Konut ve ticari yapılarda mimari plan, kat adedi, zemin kat işlevi, otopark, merdiven-asansör çekirdeği ve cephe açıklıkları kolon-perde düzenini etkiler. Özellikle farklı işlevlere sahip zemin katlar, üst katlardan farklı rijitlik oluşturabileceğinden düşey süreklilik ve deprem davranışı analiz kapsamında incelenmelidir.",
+          "Döşeme sistemi, açıklıklar ve kullanım yükleri üzerinden seçilmeli; sehim, çatlak, titreşim ve zımbalama kontrolleri yapılmalıdır. Mimari ve tesisat projelerindeki şaftlar, kanallar ve boşluklar taşıyıcı sistemle önceden koordine edilmelidir."
+        ]
+      },
+      {
+        heading: "Mevcut binalarda inceleme ve güçlendirme",
+        paragraphs: [
+          "Mevcut yapıların tadilat, kullanım değişikliği veya güçlendirme ihtiyacında ilk olarak fiili durum belirlenmelidir. Rölöve, mevcut proje, beton ve donatı bilgileri, hasarlar ve geçmiş müdahaleler birlikte incelenmeden taşıyıcı sistem kapasitesi hakkında kesin karar verilmemelidir.",
+          "Performans analizi sonrasında gerekli görülürse eleman mantolama, yeni perde, çelik veya FRP müdahaleleri proje özelinde karşılaştırılır. Güçlendirme çözümü, yapının tamamındaki rijitlik ve yük dağılımını değiştirebileceğinden bütün sistem yeniden değerlendirilmelidir."
+        ]
+      },
+      {
+        heading: "Yıldırım'da statik proje için teknik girdiler",
+        paragraphs: [
+          "Proje başlangıcında mimari çizimler, kullanım amacı, kat ve kesit bilgileri, geoteknik etüt raporu, ekipman yükleri ve parselin resmi plan belgeleri toplanmalıdır. Atölye ve üretim yapılarında makine yerleşimi, kaldırma ekipmanları ve servis boşlukları ayrıca tanımlanmalıdır.",
+          "İlçe genelindeki faaliyet profili belirli bir parselin zemin, imar veya ruhsat koşulunu göstermez. Bu veriler yetkili kurumlardan ve proje özelindeki belgelerden doğrulanmalı; statik tasarım güncel mevzuat ve mühendislik hesaplarıyla oluşturulmalıdır."
+        ]
+      }
+    ],
+    sources: [
+      { label: "Yıldırım Belediyesi – Ekonomi ve ilçedeki üretim faaliyetleri", url: "https://www.yildirim.bel.tr/sayfa/ekonomi.html" }
+    ],
+    related: ["betonarme-statik-proje-sureci", "betonarme-atolye-statik-projesi", "betonarme-fabrika-statik-projesi", "betonarme-konut-statik-projesi"]
+  },
+  {
+    slug: "bursa-gursu-betonarme-statik-proje",
+    title: "Gürsu Betonarme Statik Proje: Meyve İşleme, Depolama ve Sanayi Yapıları",
+    description: "Gürsu'da betonarme statik proje; gıda ve meyve işleme, soğuk depo, tekstil üretimi, tarımsal tesisler ve konut yapıları için tasarım yaklaşımı.",
+    category: "Bursa ve İlçelerinde Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Gürsu'nun ekonomik yapısında tarımsal üretim ile sanayi faaliyetleri birlikte yer alır. Gürsu Kaymakamlığı bilgileri, ilçede meyve üretimi ve tarımsal depolama faaliyetlerinin yanında Uludağ Organize Sanayi Bölgesi'nde gıda, meyve depolama ve nakliye, tekstil ve farklı imalat kollarının bulunduğunu belirtir. Bu yapı profili, betonarme statik proje çalışmalarında soğuk depo, işleme tesisi, atölye, fabrika ve tarımsal yapıların kendine özgü yüklerinin dikkate alınmasını gerektirir.",
+    sections: [
+      {
+        heading: "Tarımsal üretim ve gıda depolama yapıları",
+        paragraphs: [
+          "Meyve depolama, sınıflandırma, paketleme ve sevkiyat tesislerinde ürün istifleri, raf sistemleri, soğutma ekipmanları ve forklift trafiği döşeme tasarımını etkiler. Raf ayak reaksiyonları, makine mesnetleri ve zemin üzerindeki tekerlek yükleri ayrı ayrı tanımlanmalıdır. Soğuk oda panelleri, kapı açıklıkları ve tesisat geçişleri de taşıyıcı sistemle koordineli çözülmelidir.",
+          "Gıda işleme alanlarında yıkama, drenaj ve nem koşulları betonarme elemanların dayanıklılık detaylarını etkileyebilir. Döşeme eğimleri, kanallar, sıvı tutucu bölümler, derzler ve su yalıtımı mimari ve mekanik projelerle birlikte tasarlanmalıdır. Maruz kalma koşulları proje özelinde belirlenmeli; genel kabuller doğrudan her tesise uygulanmamalıdır."
+        ]
+      },
+      {
+        heading: "GÜSAB çevresinde üretim tesisi ve fabrika tasarımı",
+        paragraphs: [
+          "Gürsu Organize Sanayi Bölgesi'nde meyve suyu, meyve depolama ve nakliye, kumaş ve boya, tekstil, oto yedek parça ve farklı imalat faaliyetleri bulunduğu resmi ilçe kaynaklarında yer alır. Bu üretim çeşitliliği; makine temelleri, ağır hizmet döşemeleri, ekipman platformları, depolama alanları ve tesisat boşluklarının proje özelinde değerlendirilmesini gerektirir.",
+          "Üretim tesislerinde taşıyıcı sistem seçimi, net iç yükseklik ve açıklık ihtiyacı ile deprem davranışı birlikte ele alınmalıdır. Makine yükleri, dinamik etkiler, varsa vinç veya kaldırma sistemi reaksiyonları ve gelecekteki hat değişiklikleri proje girdileri olarak tanımlanmalıdır."
+        ]
+      },
+      {
+        heading: "Depo, lojistik ve yükleme alanları",
+        paragraphs: [
+          "Tarımsal ürünlerin ve sanayi girdilerinin depolandığı yapılarda raf düzeni, istif yüksekliği, forklift güzergâhları ve yükleme kapıları döşeme ve kolon yerleşimini etkiler. Depo döşemelerinde yerel tekerlek yükleri, raf ayak reaksiyonları, derz düzeni ve zemin altı tabakalarının özellikleri birlikte incelenmelidir.",
+          "Yükleme rampaları ve sevkiyat alanlarında araç yükleri, kot farklılıkları ve drenaj çözümleri taşıyıcı sistemle koordine edilmelidir. Kapı genişletme veya yeni yükleme alanı ekleme gibi değişiklikler kolon, perde ve kiriş düzenini etkileyebileceğinden proje revizyonuyla ele alınmalıdır."
+        ]
+      },
+      {
+        heading: "Konut yapıları ve mevcut bina değerlendirmesi",
+        paragraphs: [
+          "Gürsu'daki konut ve ticari yapı projelerinde mimari plan, kat adedi, zemin kat kullanımı, otopark ve geoteknik veriler taşıyıcı sistem kararlarını belirler. Kolon ve perde yerleşimi, döşeme açıklıkları ve temel sistemi proje özelinde seçilmeli; deprem etkisindeki rijitlik ve deformasyon kontrolleri yapılmalıdır.",
+          "Mevcut binalarda tadilat, kullanım değişikliği veya güçlendirme ihtiyacı varsa mevcut taşıyıcı sistemin rölövesi, malzeme özellikleri, donatı bilgileri ve hasar durumu incelenmelidir. Performans analizi sonuçları üzerinden gerekli müdahaleler bütün yapı davranışı dikkate alınarak tasarlanmalıdır."
+        ]
+      },
+      {
+        heading: "Gürsu'da statik proje için gerekli girdiler",
+        paragraphs: [
+          "Yeni yapı projelerinde mimari çizimler, geoteknik etüt raporu, kullanım amacı, kat yükseklikleri, açıklıklar ve resmi parsel bilgileri gerekir. Gıda ve tarımsal tesislerde soğuk oda düzeni, raf yükleri, makine listesi, yıkama alanları ve ürün depolama senaryosu ayrıca temin edilmelidir.",
+          "Gürsu genelindeki tarımsal veya sanayi profili, tek bir parselin zemin koşullarını veya yapılaşma haklarını tanımlamaz. İmar planı, plan notları ve zemin verileri ilgili resmi belgelerden doğrulanarak taşıyıcı sistem tasarımına dahil edilmelidir."
+        ]
+      }
+    ],
+    sources: [
+      { label: "Gürsu Kaymakamlığı – Ekonomi, sanayi ve tarımsal üretim bilgileri", url: "https://www.gursu.gov.tr/ekonomi" },
+      { label: "Bursa Yatırım Destek Ofisi – Organize Sanayi Bölgeleri", url: "https://bursainvest.gov.tr/tr/yatirim-bolgeleri/organize-sanayi-bolgeleri/" }
+    ],
+    related: ["betonarme-depo-lojistik-yapi-statik-projesi", "betonarme-fabrika-statik-projesi", "betonarme-tarimsal-yapi-statik-projesi", "betonarme-statik-proje-sureci"]
+  },
+  {
+    slug: "bursa-kestel-betonarme-statik-proje",
+    title: "Kestel Betonarme Statik Proje: Tekstil, Metal ve Üretim Tesisleri",
+    description: "Kestel'de betonarme statik proje; Kestel ve Barakfakih sanayi alanları, tekstil ve metal üretimi, fabrika, atölye ve depo yapıları için mühendislik.",
+    category: "Bursa ve İlçelerinde Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Kestel ilçesinde Kestel Organize Sanayi Bölgesi ve Barakfakih Organize Sanayi Bölgesi gibi üretim alanları bulunur. Bursa Yatırım Destek Ofisi kayıtlarında Kestel OSB için tekstil; Barakfakih OSB için tekstil ve metal sektörleri öne çıkarılır. Bu üretim profili, betonarme statik proje çalışmalarında fabrika, atölye, depo ve yardımcı tesislerin kullanım yükleri ile ekipman gereksinimlerinin doğru tanımlanmasını önemli hale getirir.",
+    sections: [
+      {
+        heading: "Kestel sanayi alanlarında yapı türüne göre proje yaklaşımı",
+        paragraphs: [
+          "Tekstil ve metal üretim tesislerinde üretim hattı, makine yerleşimi, hammadde depolama, sevkiyat ve bakım alanları taşıyıcı sistem düzenini etkiler. Kolon aksları, net iç yükseklik, geniş kapı açıklıkları ve döşeme yükleri üretim akışına göre planlanmalıdır. Yapının yalnızca mevcut makine düzenine değil, işveren tarafından öngörülen kapasite ve kullanım senaryosuna göre tasarlanması gerekir.",
+          "Atölye ve küçük üretim yapılarında servis çukurları, tezgâh kaideleri, ara platformlar ve kaldırma ekipmanları bulunabilir. Bu elemanların ana taşıyıcı sisteme aktardığı kuvvetler, ankraj ve bağlantı detaylarıyla birlikte değerlendirilmelidir."
+        ]
+      },
+      {
+        heading: "Tekstil ve metal tesislerinde özel yükler",
+        paragraphs: [
+          "Tekstil tesislerinde makineler, kumaş depolama, boya veya yıkama prosesleri, havalandırma ve tesisat sistemleri döşeme ve kiriş tasarımını etkileyebilir. Metal üretiminde ise ağır tezgâhlar, presler, malzeme stokları ve taşıma ekipmanları belirli bölgelerde yüksek reaksiyonlar oluşturabilir. Yüklerin konumu ve çalışma biçimi, genel yayılı yük kabullerinden ayrı incelenmelidir.",
+          "Dönen veya darbeli makineler için üretici verileri üzerinden dinamik etkiler ve titreşim koşulları değerlendirilmelidir. Makine temeli, zemin döşemesi ve ana bina temeli arasındaki etkileşim, ekipmanın hassasiyeti ve çalışma koşullarına göre çözümlenmelidir."
+        ]
+      },
+      {
+        heading: "Depo, yükleme ve lojistik alanları",
+        paragraphs: [
+          "Üretim tesislerinde hammadde ve mamul depoları, raf sistemleri, forklift yolları ve yükleme rampaları farklı döşeme yükleri oluşturur. Raf ayak reaksiyonları, tekerlek yükleri ve noktasal ekipman etkileri döşeme tasarımında dikkate alınmalıdır. Derzler, drenaj kanalları ve kapı eşikleri yük aktarımını zayıflatmayacak şekilde düzenlenmelidir.",
+          "Yükleme alanlarında araç manevrası ve rampa kotları kolon, perde ve temel düzeniyle koordine edilmelidir. Sonradan açılan kapılar veya büyütülen boşluklar taşıyıcı elemanların kapasitesini etkileyebileceğinden değişiklikler proje üzerinden kontrol edilmelidir."
+        ]
+      },
+      {
+        heading: "Deprem tasarımı ve taşıyıcı sistem sürekliliği",
+        paragraphs: [
+          "Sanayi yapılarında tek katlı yüksek hacimler, ara katlar, ağır ekipmanlar ve farklı rijitlikte bölümler bulunabilir. Kütle ve rijitlik dağılımı, burulma, yatay deplasmanlar ve ikinci mertebe etkileri analiz kapsamında incelenmelidir. Üretim ekipmanlarının bina taşıyıcısına bağlanma biçimi ve deprem sırasında oluşturabileceği etkiler proje girdileri arasında tanımlanmalıdır.",
+          "Perde ve çerçeve düzeni, iki ana doğrultuda yeterli dayanım ve rijitlik sağlayacak şekilde seçilmelidir. Döşeme diyaframı, çatı düzlemi, kolon ve perdelerin temele bağlantısı birlikte kontrol edilmeli; analiz modeli gerçek mesnet ve bağlantı koşullarını temsil etmelidir."
+        ]
+      },
+      {
+        heading: "Kestel'de statik proje için gerekli teknik belgeler",
+        paragraphs: [
+          "Mimari proje, geoteknik etüt raporu, yapı kullanım amacı, makine listesi, ekipman reaksiyonları, raf yerleşimi ve varsa kaldırma sistemi bilgileri tasarımın temel girdileridir. Mevcut tesislerde eski statik proje, tadilat kayıtları, saha ölçümleri ve hasar bilgileri de incelenmelidir.",
+          "Sanayi bölgesi veya mahalle adı, parselin zemin ve imar koşullarını tek başına belirlemez. Plan notları, ruhsat koşulları ve geoteknik veriler ilgili resmi belgeler üzerinden doğrulanmalı; statik tasarım bu verilerle hazırlanmalıdır."
+        ]
+      }
+    ],
+    sources: [
+      { label: "Bursa Yatırım Destek Ofisi – Kestel ve Barakfakih OSB sektör bilgileri", url: "https://bursainvest.gov.tr/tr/yatirim-bolgeleri/organize-sanayi-bolgeleri/" },
+      { label: "Barakfakih OSB – Firma rehberi", url: "https://bosab.org.tr/firma-rehberi" }
+    ],
+    related: ["betonarme-fabrika-statik-projesi", "betonarme-atolye-statik-projesi", "betonarme-depo-lojistik-yapi-statik-projesi", "betonarme-statik-proje-sureci"]
+  },
+  {
+    slug: "bursa-gemlik-betonarme-statik-proje",
+    title: "Gemlik Betonarme Statik Proje: Liman, Lojistik ve Endüstriyel Tesisler",
+    description: "Gemlik'te betonarme statik proje; liman ve lojistik tesisleri, sanayi yapıları, depolar, üretim tesisleri, konut ve mevcut bina değerlendirmesi.",
+    category: "Bursa ve İlçelerinde Statik Proje",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    intro: "Gemlik, liman faaliyetleri, sanayi tesisleri, depolama ve tarımsal üretimin bir arada bulunduğu bir ilçedir. Gemlik Bölge Liman Başkanlığı kayıtlarında Gemport, Borusan, BP, MKS ve Roda gibi liman tesisleri listelenir; ilçenin sanayi ve ticaret yapısı liman bağlantılı lojistik faaliyetlerle birlikte şekillenir. Bu nedenle Gemlik'te betonarme statik proje çalışmaları, konut ve ticari yapılardan ağır hizmet depolarına ve endüstriyel tesislere kadar farklı mühendislik ihtiyaçlarını kapsar.",
+    sections: [
+      {
+        heading: "Liman ve lojistik tesislerinin taşıyıcı sistem ihtiyaçları",
+        paragraphs: [
+          "Liman bağlantılı depolama ve lojistik yapılarında geniş açıklıklar, yüksek iç hacim, yükleme alanları, araç dolaşımı ve raf sistemleri öne çıkar. Depo döşemelerinde forklift ve raf ayak reaksiyonları, yükleme rampalarında araç yükleri, üst örtü ve ekipmanlarda ise bakım ve işletme yükleri dikkate alınmalıdır. Taşıyıcı sistem, lojistik operasyonun akışını engellemeyecek şekilde planlanırken dayanım ve rijitlik koşulları korunmalıdır.",
+          "Liman sahasına hizmet veren kapalı depolar, antrepolar ve yardımcı yapılar farklı yük ve kullanım senaryolarına sahip olabilir. Depolanan ürün, raf düzeni, istif yüksekliği, ekipman ve araç hareketleri proje başlangıcında tanımlanmalıdır. Kullanım değişikliği veya kapasite artışı planlanıyorsa tasarım yükleri ve sınırları açıkça belirlenmelidir."
+        ]
+      },
+      {
+        heading: "Endüstriyel tesisler ve özel ekipman temelleri",
+        paragraphs: [
+          "Gemlik'te liman faaliyetlerinin yanında kimya, gübre, demir-çelik, boru, metal ve gıda üretimi gibi sanayi kolları da bulunur. Bu tür tesislerde makine temelleri, tank ve ekipman kaideleri, boru hatları, platformlar, ağır hizmet döşemeleri ve bakım alanları taşıyıcı sistem tasarımını etkiler. Ekipman üreticilerinin verdiği reaksiyonlar ve işletme koşulları statik proje girdisi olarak temin edilmelidir.",
+          "Tank, silo ve benzeri depolama yapılarında dolu-boş durumlar, sıvı veya malzeme basıncı, ankraj ve temel bağlantıları ayrı değerlendirilmelidir. Dinamik çalışan makinelerde titreşim etkileri, temel kütlesi ve zemin etkileşimi proje özelinde incelenmelidir. Kimyasal veya nemli ortamlarda betonarme elemanların dayanıklılık koşulları gerçek maruz kalma verileriyle belirlenmelidir."
+        ]
+      },
+      {
+        heading: "Konut, ticari yapı ve mevcut bina değerlendirmesi",
+        paragraphs: [
+          "Gemlik'te konut, ticari yapı, ofis, küçük üretim ve hizmet yapıları için taşıyıcı sistem tasarımı yapılırken mimari plan, kat adedi, açıklıklar, kullanım yükleri ve zemin etüt raporu birlikte incelenmelidir. Kıyı ilçesi olması, her parsel için aynı zemin veya çevresel etki koşullarının geçerli olduğu anlamına gelmez; parsel verileri ve yapı çevresi ayrıca değerlendirilmelidir.",
+          "Mevcut yapılarda performans analizi, tadilat veya güçlendirme ihtiyacı varsa rölöve, malzeme ve donatı bilgileri, hasar durumu ve geçmiş müdahaleler belirlenmelidir. Güçlendirme yöntemi, yalnızca tekil eleman kapasitesine göre değil, tüm taşıyıcı sistemin davranışı ve temel bağlantıları üzerinden seçilmelidir."
+        ]
+      },
+      {
+        heading: "Deprem, zemin ve dayanıklılık kontrolleri",
+        paragraphs: [
+          "Gemlik'teki her yeni yapı için deprem tasarım girdileri ve zemin koşulları ilgili resmi ve teknik belgeler üzerinden belirlenmelidir. Taşıyıcı sistemin kütle ve rijitlik dağılımı, burulma, kat ötelemeleri, ikinci mertebe etkileri ve temel reaksiyonları analiz kapsamında kontrol edilmelidir. Sanayi ve liman tesislerinde ağır ekipmanların deprem sırasında oluşturabileceği etkiler de tasarım kabullerine dahil edilmelidir.",
+          "Deniz ve liman çevresindeki yapılarda betonarme dayanıklılığı; gerçek atmosferik maruziyet, su teması, kimyasal etki, işletme koşulları ve bakım stratejisi dikkate alınarak değerlendirilmelidir. Pas payı, beton özellikleri, çatlak kontrolü, yüzey koruması ve su yalıtımı detayları proje koşullarına göre belirlenmelidir."
+        ]
+      },
+      {
+        heading: "Gemlik'te statik proje için gerekli teknik veriler",
+        paragraphs: [
+          "Yeni yapılarda mimari proje, geoteknik etüt raporu, kullanım amacı, kat ve kesit bilgileri, parselin resmi plan verileri ve çevre yapı koşulları gerekir. Liman ve sanayi tesislerinde bunlara ek olarak ekipman listeleri, tank veya makine yükleri, raf ve depolama düzeni, vinç veya kaldırma sistemi reaksiyonları ve lojistik akış bilgileri temin edilmelidir.",
+          "MKA Statik Proje Ofisi, Gemlik ve Bursa genelinde betonarme statik proje, taşıyıcı sistem tasarımı, endüstriyel yapı değerlendirmesi ve mevcut bina performans analizi kapsamında mühendislik çalışmaları yürütür. Proje kapsamı, teknik belgeler ve yapının kullanım senaryosu incelendikten sonra belirlenir."
+        ]
+      }
+    ],
+    sources: [
+      { label: "Gemlik Bölge Liman Başkanlığı – Liman tesisleri", url: "https://gemlikliman.uab.gov.tr/" },
+      { label: "Gemlik Belediyesi – 2025–2029 Stratejik Plan, ekonomik durum", url: "https://gemlik.bel.tr/Dosyalar/Raporlar/Stratejik%20Plan%202025-2029.pdf" },
+      { label: "Bursa Yatırım Destek Ofisi – Gemlik Özel Endüstri Bölgesi", url: "https://bursainvest.gov.tr/investment-areas/industrial-zones/" }
+    ],
+    related: ["betonarme-fabrika-statik-projesi", "betonarme-depo-lojistik-yapi-statik-projesi", "betonarme-temel-sistemleri", "betonarme-statik-proje-sureci"]
+  },
 
 ];
